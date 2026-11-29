@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-11-29 11:20**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-11-29 20:41**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [国考](https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83) — 170.3万 · 热
-2. [iPhoneDuo直播中爆屏](https://s.weibo.com/weibo?q=%23iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F%23) — 93.8万 · 新
-3. [来自天宫的礼物即将抵达地球](https://s.weibo.com/weibo?q=%23%E6%9D%A5%E8%87%AA%E5%A4%A9%E5%AE%AB%E7%9A%84%E7%A4%BC%E7%89%A9%E5%8D%B3%E5%B0%86%E6%8A%B5%E8%BE%BE%E5%9C%B0%E7%90%83%23) — 85.1万 · 新
-4. [霍启山娜然宣布恋情](https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%23) — 82.4万 · 热
-5. [户籍工作人员把刘招男改成刘照嫣](https://s.weibo.com/weibo?q=%E6%88%B7%E7%B1%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E6%8A%8A%E5%88%98%E6%8B%9B%E7%94%B7%E6%94%B9%E6%88%90%E5%88%98%E7%85%A7%E5%AB%A3) — 77.6万 · 热
-6. [爷爷从来没有把刘星当成后孙](https://s.weibo.com/weibo?q=%23%E7%88%B7%E7%88%B7%E4%BB%8E%E6%9D%A5%E6%B2%A1%E6%9C%89%E6%8A%8A%E5%88%98%E6%98%9F%E5%BD%93%E6%88%90%E5%90%8E%E5%AD%99%23) — 73.2万 · 热
-7. [避风塘 炸味精](https://s.weibo.com/weibo?q=%E9%81%BF%E9%A3%8E%E5%A1%98+%E7%82%B8%E5%91%B3%E7%B2%BE) — 58.6万 · 热
-8. [A股明起实施重要调整](https://s.weibo.com/weibo?q=%23A%E8%82%A1%E6%98%8E%E8%B5%B7%E5%AE%9E%E6%96%BD%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4%23) — 56.5万 · 新
-9. [青稚打完比赛回来家变天了](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E6%89%93%E5%AE%8C%E6%AF%94%E8%B5%9B%E5%9B%9E%E6%9D%A5%E5%AE%B6%E5%8F%98%E5%A4%A9%E4%BA%86%23) — 43.4万
-10. [后会友期剪辑删减争议](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%89%AA%E8%BE%91%E5%88%A0%E5%87%8F%E4%BA%89%E8%AE%AE) — 29.3万 · 新
+2. [干部卧底送外卖14天发现145个问题](https://s.weibo.com/weibo?q=%23%E5%B9%B2%E9%83%A8%E5%8D%A7%E5%BA%95%E9%80%81%E5%A4%96%E5%8D%9614%E5%A4%A9%E5%8F%91%E7%8E%B0145%E4%B8%AA%E9%97%AE%E9%A2%98%23) — 115.2万 · 热
+3. [iPhoneDuo直播中爆屏](https://s.weibo.com/weibo?q=%23iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F%23) — 93.8万 · 新
+4. [来自天宫的礼物即将抵达地球](https://s.weibo.com/weibo?q=%23%E6%9D%A5%E8%87%AA%E5%A4%A9%E5%AE%AB%E7%9A%84%E7%A4%BC%E7%89%A9%E5%8D%B3%E5%B0%86%E6%8A%B5%E8%BE%BE%E5%9C%B0%E7%90%83%23) — 85.1万 · 新
+5. [霍启山娜然宣布恋情](https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%23) — 82.4万 · 热
+6. [警方通报50余人摘橘逃单](https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A550%E4%BD%99%E4%BA%BA%E6%91%98%E6%A9%98%E9%80%83%E5%8D%95%23) — 81.4万 · 新
+7. [户籍工作人员把刘招男改成刘照嫣](https://s.weibo.com/weibo?q=%E6%88%B7%E7%B1%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E6%8A%8A%E5%88%98%E6%8B%9B%E7%94%B7%E6%94%B9%E6%88%90%E5%88%98%E7%85%A7%E5%AB%A3) — 77.6万 · 热
+8. [爷爷从来没有把刘星当成后孙](https://s.weibo.com/weibo?q=%23%E7%88%B7%E7%88%B7%E4%BB%8E%E6%9D%A5%E6%B2%A1%E6%9C%89%E6%8A%8A%E5%88%98%E6%98%9F%E5%BD%93%E6%88%90%E5%90%8E%E5%AD%99%23) — 73.2万 · 热
+9. [一起看12月新规](https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%B5%B7%E7%9C%8B12%E6%9C%88%E6%96%B0%E8%A7%84%23) — 67万 · 新
+10. [Lisa和伴舞的尺度](https://s.weibo.com/weibo?q=%23Lisa%E5%92%8C%E4%BC%B4%E8%88%9E%E7%9A%84%E5%B0%BA%E5%BA%A6%23) — 62.2万 · 新
 
 ### 抖音
 
 1. [曼联主场0:4不敌布伦特福德](https://www.douyin.com/search/%E6%9B%BC%E8%81%94%E4%B8%BB%E5%9C%BA0:4%E4%B8%8D%E6%95%8C%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7) — 1149.6万
-2. [立陶宛高层两天内对台三次发声](https://www.douyin.com/search/%E7%AB%8B%E9%99%B6%E5%AE%9B%E9%AB%98%E5%B1%82%E4%B8%A4%E5%A4%A9%E5%86%85%E5%AF%B9%E5%8F%B0%E4%B8%89%E6%AC%A1%E5%8F%91%E5%A3%B0) — 1132.1万
-3. [2026年成都混团抽签结果](https://www.douyin.com/search/2026%E5%B9%B4%E6%88%90%E9%83%BD%E6%B7%B7%E5%9B%A2%E6%8A%BD%E7%AD%BE%E7%BB%93%E6%9E%9C) — 1130.7万
-4. [我国智慧农业应用场景加速拓展](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E6%99%BA%E6%85%A7%E5%86%9C%E4%B8%9A%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF%E5%8A%A0%E9%80%9F%E6%8B%93%E5%B1%95) — 1120.1万
-5. [张水华获2026仙马女子半马冠军](https://www.douyin.com/search/%E5%BC%A0%E6%B0%B4%E5%8D%8E%E8%8E%B72026%E4%BB%99%E9%A9%AC%E5%A5%B3%E5%AD%90%E5%8D%8A%E9%A9%AC%E5%86%A0%E5%86%9B) — 1111.5万
-6. [俄乌两军冬季战前补给成重中之重](https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E4%B8%A4%E5%86%9B%E5%86%AC%E5%AD%A3%E6%88%98%E5%89%8D%E8%A1%A5%E7%BB%99%E6%88%90%E9%87%8D%E4%B8%AD%E4%B9%8B%E9%87%8D) — 1107.7万
-7. [神23和神24航天员完成在轨交接](https://www.douyin.com/search/%E7%A5%9E23%E5%92%8C%E7%A5%9E24%E8%88%AA%E5%A4%A9%E5%91%98%E5%AE%8C%E6%88%90%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5) — 1107.6万
-8. [U17国足将迎战塞尔维亚](https://www.douyin.com/search/U17%E5%9B%BD%E8%B6%B3%E5%B0%86%E8%BF%8E%E6%88%98%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A) — 1105.5万
-9. [巴方官员同巴基斯坦航天员通话](https://www.douyin.com/search/%E5%B7%B4%E6%96%B9%E5%AE%98%E5%91%98%E5%90%8C%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E9%80%9A%E8%AF%9D) — 1054.3万
-10. [男篮世预赛对阵黎巴嫩名单出炉](https://www.douyin.com/search/%E7%94%B7%E7%AF%AE%E4%B8%96%E9%A2%84%E8%B5%9B%E5%AF%B9%E9%98%B5%E9%BB%8E%E5%B7%B4%E5%AB%A9%E5%90%8D%E5%8D%95%E5%87%BA%E7%82%89) — 1054.2万
+2. [湘超半决赛长沙vs永州](https://www.douyin.com/search/%E6%B9%98%E8%B6%85%E5%8D%8A%E5%86%B3%E8%B5%9B%E9%95%BF%E6%B2%99vs%E6%B0%B8%E5%B7%9E) — 1143.8万
+3. [比玩捏捏更过瘾的是自己做捏捏](https://www.douyin.com/search/%E6%AF%94%E7%8E%A9%E6%8D%8F%E6%8D%8F%E6%9B%B4%E8%BF%87%E7%98%BE%E7%9A%84%E6%98%AF%E8%87%AA%E5%B7%B1%E5%81%9A%E6%8D%8F%E6%8D%8F) — 1143万
+4. [长征六号丙遥三运载火箭发射成功](https://www.douyin.com/search/%E9%95%BF%E5%BE%81%E5%85%AD%E5%8F%B7%E4%B8%99%E9%81%A5%E4%B8%89%E8%BF%90%E8%BD%BD%E7%81%AB%E7%AE%AD%E5%8F%91%E5%B0%84%E6%88%90%E5%8A%9F) — 1138.7万
+5. [立陶宛高层两天内对台三次发声](https://www.douyin.com/search/%E7%AB%8B%E9%99%B6%E5%AE%9B%E9%AB%98%E5%B1%82%E4%B8%A4%E5%A4%A9%E5%86%85%E5%AF%B9%E5%8F%B0%E4%B8%89%E6%AC%A1%E5%8F%91%E5%A3%B0) — 1132.1万
+6. [2026年成都混团抽签结果](https://www.douyin.com/search/2026%E5%B9%B4%E6%88%90%E9%83%BD%E6%B7%B7%E5%9B%A2%E6%8A%BD%E7%AD%BE%E7%BB%93%E6%9E%9C) — 1130.7万
+7. [我国智慧农业应用场景加速拓展](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E6%99%BA%E6%85%A7%E5%86%9C%E4%B8%9A%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF%E5%8A%A0%E9%80%9F%E6%8B%93%E5%B1%95) — 1120.1万
+8. [张水华获2026仙马女子半马冠军](https://www.douyin.com/search/%E5%BC%A0%E6%B0%B4%E5%8D%8E%E8%8E%B72026%E4%BB%99%E9%A9%AC%E5%A5%B3%E5%AD%90%E5%8D%8A%E9%A9%AC%E5%86%A0%E5%86%9B) — 1111.5万
+9. [俄乌两军冬季战前补给成重中之重](https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E4%B8%A4%E5%86%9B%E5%86%AC%E5%AD%A3%E6%88%98%E5%89%8D%E8%A1%A5%E7%BB%99%E6%88%90%E9%87%8D%E4%B8%AD%E4%B9%8B%E9%87%8D) — 1107.7万
+10. [神23和神24航天员完成在轨交接](https://www.douyin.com/search/%E7%A5%9E23%E5%92%8C%E7%A5%9E24%E8%88%AA%E5%A4%A9%E5%91%98%E5%AE%8C%E6%88%90%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5) — 1107.6万
 
 ### 小红书
 
