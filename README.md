@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-11-30 04:58**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-11-30 10:59**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [中国男篮vs黎巴嫩男篮](https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AEvs%E9%BB%8E%E5%B7%B4%E5%AB%A9%E7%94%B7%E7%AF%AE) — 20.6万
-2. [李在明登山鞋底开裂脱落画面](https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%9C%A8%E6%98%8E%E7%99%BB%E5%B1%B1%E9%9E%8B%E5%BA%95%E5%BC%80%E8%A3%82%E8%84%B1%E8%90%BD%E7%94%BB%E9%9D%A2%23) — 7.7万
-3. [服务消费上新解锁美好生活新体验](https://s.weibo.com/weibo?q=%23%E6%9C%8D%E5%8A%A1%E6%B6%88%E8%B4%B9%E4%B8%8A%E6%96%B0%E8%A7%A3%E9%94%81%E7%BE%8E%E5%A5%BD%E7%94%9F%E6%B4%BB%E6%96%B0%E4%BD%93%E9%AA%8C%23) — 7.5万
-4. [厉娜和何洁谁在说谎](https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%92%8C%E4%BD%95%E6%B4%81%E8%B0%81%E5%9C%A8%E8%AF%B4%E8%B0%8E) — 7.3万 · 热
-5. [神23回地球](https://s.weibo.com/weibo?q=%23%E7%A5%9E23%E5%9B%9E%E5%9C%B0%E7%90%83%23) — 6.9万
-6. [王子璇评论区](https://s.weibo.com/weibo?q=%E7%8E%8B%E5%AD%90%E7%92%87%E8%AF%84%E8%AE%BA%E5%8C%BA) — 6.6万 · 热
-7. [3名航天员踏上回家之旅](https://s.weibo.com/weibo?q=%233%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E8%B8%8F%E4%B8%8A%E5%9B%9E%E5%AE%B6%E4%B9%8B%E6%97%85%23) — 6.3万
-8. [恩佐英超比赛表现](https://s.weibo.com/weibo?q=%E6%81%A9%E4%BD%90%E8%8B%B1%E8%B6%85%E6%AF%94%E8%B5%9B%E8%A1%A8%E7%8E%B0) — 6.2万
-9. [厉娜怕自己影响何洁掉粉](https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E6%80%95%E8%87%AA%E5%B7%B1%E5%BD%B1%E5%93%8D%E4%BD%95%E6%B4%81%E6%8E%89%E7%B2%89%23) — 6万 · 热
-10. [阿森纳2比2曼城](https://s.weibo.com/weibo?q=%23%E9%98%BF%E6%A3%AE%E7%BA%B32%E6%AF%942%E6%9B%BC%E5%9F%8E%23) — 3.9万
+1. [建议大家要多交低熵体朋友](https://s.weibo.com/weibo?q=%23%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E8%A6%81%E5%A4%9A%E4%BA%A4%E4%BD%8E%E7%86%B5%E4%BD%93%E6%9C%8B%E5%8F%8B%23) — 107.7万 · 新
+2. [今年是暖冬前冬冷后冬暖](https://s.weibo.com/weibo?q=%23%E4%BB%8A%E5%B9%B4%E6%98%AF%E6%9A%96%E5%86%AC%E5%89%8D%E5%86%AC%E5%86%B7%E5%90%8E%E5%86%AC%E6%9A%96%23) — 76万 · 热
+3. [神舟二十三号返回全记录](https://s.weibo.com/weibo?q=%23%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95%23) — 61.2万
+4. [伊能静 我谁也不站](https://s.weibo.com/weibo?q=%E4%BC%8A%E8%83%BD%E9%9D%99+%E6%88%91%E8%B0%81%E4%B9%9F%E4%B8%8D%E7%AB%99) — 54.8万 · 新
+5. [中国单次在轨时间最长女航天员](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%8D%95%E6%AC%A1%E5%9C%A8%E8%BD%A8%E6%97%B6%E9%97%B4%E6%9C%80%E9%95%BF%E5%A5%B3%E8%88%AA%E5%A4%A9%E5%91%98%23) — 47.8万 · 新
+6. [巴基斯坦航天员出舱了](https://s.weibo.com/weibo?q=%23%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E4%BA%86%23) — 36.5万
+7. [05后女大学生反向代购月入6万多](https://s.weibo.com/weibo?q=%2305%E5%90%8E%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD%E6%9C%88%E5%85%A56%E4%B8%87%E5%A4%9A%23) — 32.9万 · 新
+8. [金正恩将访华](https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E%23) — 32万
+9. [成毅演技](https://s.weibo.com/weibo?q=%E6%88%90%E6%AF%85%E6%BC%94%E6%8A%80) — 32万 · 新
+10. [中国男篮致歉](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E8%87%B4%E6%AD%89%23) — 31.8万
 
 ### 抖音
 
-1. [男篮世预赛对阵黎巴嫩名单出炉](https://www.douyin.com/search/%E7%94%B7%E7%AF%AE%E4%B8%96%E9%A2%84%E8%B5%9B%E5%AF%B9%E9%98%B5%E9%BB%8E%E5%B7%B4%E5%AB%A9%E5%90%8D%E5%8D%95%E5%87%BA%E7%82%89) — 1210.4万
-2. [湘超长沙4:1永州晋级决赛](https://www.douyin.com/search/%E6%B9%98%E8%B6%85%E9%95%BF%E6%B2%994:1%E6%B0%B8%E5%B7%9E%E6%99%8B%E7%BA%A7%E5%86%B3%E8%B5%9B) — 1105.4万
-3. [长征六号丙遥三运载火箭发射成功](https://www.douyin.com/search/%E9%95%BF%E5%BE%81%E5%85%AD%E5%8F%B7%E4%B8%99%E9%81%A5%E4%B8%89%E8%BF%90%E8%BD%BD%E7%81%AB%E7%AE%AD%E5%8F%91%E5%B0%84%E6%88%90%E5%8A%9F) — 1073万
-4. [湘超半决赛湘潭绝杀娄底](https://www.douyin.com/search/%E6%B9%98%E8%B6%85%E5%8D%8A%E5%86%B3%E8%B5%9B%E6%B9%98%E6%BD%AD%E7%BB%9D%E6%9D%80%E5%A8%84%E5%BA%95) — 1066万
-5. [贾冰冷面复刻](https://www.douyin.com/search/%E8%B4%BE%E5%86%B0%E5%86%B7%E9%9D%A2%E5%A4%8D%E5%88%BB) — 1009.5万
-6. [阿图什杯阿克苏益民队夺冠](https://www.douyin.com/search/%E9%98%BF%E5%9B%BE%E4%BB%80%E6%9D%AF%E9%98%BF%E5%85%8B%E8%8B%8F%E7%9B%8A%E6%B0%91%E9%98%9F%E5%A4%BA%E5%86%A0) — 1008.2万
-7. [东北人上了火车就开席](https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E4%BA%BA%E4%B8%8A%E4%BA%86%E7%81%AB%E8%BD%A6%E5%B0%B1%E5%BC%80%E5%B8%AD) — 881.8万
-8. [神舟二十三号返回在即救护队备勤](https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%9C%A8%E5%8D%B3%E6%95%91%E6%8A%A4%E9%98%9F%E5%A4%87%E5%8B%A4) — 853.1万
-9. [英超埃弗顿1:1利物浦](https://www.douyin.com/search/%E8%8B%B1%E8%B6%85%E5%9F%83%E5%BC%97%E9%A1%BF1:1%E5%88%A9%E7%89%A9%E6%B5%A6) — 787.2万
-10. [王楚钦孙颖莎2:1胜印度组合](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E2:1%E8%83%9C%E5%8D%B0%E5%BA%A6%E7%BB%84%E5%90%88) — 785.7万
+1. [金正恩将访华](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E) — 1211.6万
+2. [巴基斯坦航天员顺利出舱](https://www.douyin.com/search/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E9%A1%BA%E5%88%A9%E5%87%BA%E8%88%B1) — 1211.5万
+3. [男篮世预赛对阵黎巴嫩名单出炉](https://www.douyin.com/search/%E7%94%B7%E7%AF%AE%E4%B8%96%E9%A2%84%E8%B5%9B%E5%AF%B9%E9%98%B5%E9%BB%8E%E5%B7%B4%E5%AB%A9%E5%90%8D%E5%8D%95%E5%87%BA%E7%82%89) — 1210.4万
+4. [神23载人飞行任务取得圆满成功](https://www.douyin.com/search/%E7%A5%9E23%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E5%8F%96%E5%BE%97%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F) — 1202.4万
+5. [中国男篮致歉](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E8%87%B4%E6%AD%89) — 1142万
+6. [湘超长沙4:1永州晋级决赛](https://www.douyin.com/search/%E6%B9%98%E8%B6%85%E9%95%BF%E6%B2%994:1%E6%B0%B8%E5%B7%9E%E6%99%8B%E7%BA%A7%E5%86%B3%E8%B5%9B) — 1105.4万
+7. [神舟二十三号返回全记录](https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95) — 1079.7万
+8. [长征六号丙遥三运载火箭发射成功](https://www.douyin.com/search/%E9%95%BF%E5%BE%81%E5%85%AD%E5%8F%B7%E4%B8%99%E9%81%A5%E4%B8%89%E8%BF%90%E8%BD%BD%E7%81%AB%E7%AE%AD%E5%8F%91%E5%B0%84%E6%88%90%E5%8A%9F) — 1073万
+9. [湘超半决赛湘潭绝杀娄底](https://www.douyin.com/search/%E6%B9%98%E8%B6%85%E5%8D%8A%E5%86%B3%E8%B5%9B%E6%B9%98%E6%BD%AD%E7%BB%9D%E6%9D%80%E5%A8%84%E5%BA%95) — 1066万
+10. [中国男篮加时不敌黎巴嫩](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E5%8A%A0%E6%97%B6%E4%B8%8D%E6%95%8C%E9%BB%8E%E5%B7%B4%E5%AB%A9) — 1065.8万
 
 ### 小红书
 
