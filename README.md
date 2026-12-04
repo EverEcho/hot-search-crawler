@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-04 05:52**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-04 19:19**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [后会友期 变质](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E5%8F%98%E8%B4%A8) — 22.9万 · 热
-2. [红楼梦的小戏骨们就这样暴力长开](https://s.weibo.com/weibo?q=%23%E7%BA%A2%E6%A5%BC%E6%A2%A6%E7%9A%84%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80%23) — 16.8万 · 剧集
-3. [法润青春宪在启程](https://s.weibo.com/weibo?q=%E6%B3%95%E6%B6%A6%E9%9D%92%E6%98%A5%E5%AE%AA%E5%9C%A8%E5%90%AF%E7%A8%8B) — 12.6万
-4. [我国癌症从感染型向生活型转变](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E7%99%8C%E7%97%87%E4%BB%8E%E6%84%9F%E6%9F%93%E5%9E%8B%E5%90%91%E7%94%9F%E6%B4%BB%E5%9E%8B%E8%BD%AC%E5%8F%98%23) — 5.7万
-5. [顾居居晒青稚白小纯夏决数据](https://s.weibo.com/weibo?q=%E9%A1%BE%E5%B1%85%E5%B1%85%E6%99%92%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A4%8F%E5%86%B3%E6%95%B0%E6%8D%AE) — 5万
-6. [中戏演员说600一天没法接](https://s.weibo.com/weibo?q=%E4%B8%AD%E6%88%8F%E6%BC%94%E5%91%98%E8%AF%B4600%E4%B8%80%E5%A4%A9%E6%B2%A1%E6%B3%95%E6%8E%A5) — 4.9万 · 热
-7. [世界泳联回应张展硕夺冠](https://s.weibo.com/weibo?q=%23%E4%B8%96%E7%95%8C%E6%B3%B3%E8%81%94%E5%9B%9E%E5%BA%94%E5%BC%A0%E5%B1%95%E7%A1%95%E5%A4%BA%E5%86%A0%23) — 4.8万
-8. [意大利海边发现中国女留学生遗体](https://s.weibo.com/weibo?q=%23%E6%84%8F%E5%A4%A7%E5%88%A9%E6%B5%B7%E8%BE%B9%E5%8F%91%E7%8E%B0%E4%B8%AD%E5%9B%BD%E5%A5%B3%E7%95%99%E5%AD%A6%E7%94%9F%E9%81%97%E4%BD%93%23) — 4.4万
-9. [爱情公寓AI短片作者向娄艺潇道歉](https://s.weibo.com/weibo?q=%23%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93AI%E7%9F%AD%E7%89%87%E4%BD%9C%E8%80%85%E5%90%91%E5%A8%84%E8%89%BA%E6%BD%87%E9%81%93%E6%AD%89%23) — 4.2万 · 剧集
-10. [睡前9分钟修复皮质醇快速入睡](https://s.weibo.com/weibo?q=%23%E7%9D%A1%E5%89%8D9%E5%88%86%E9%92%9F%E4%BF%AE%E5%A4%8D%E7%9A%AE%E8%B4%A8%E9%86%87%E5%BF%AB%E9%80%9F%E5%85%A5%E7%9D%A1%23) — 4.1万
+1. [老板想7000块挖李佳琦](https://s.weibo.com/weibo?q=%E8%80%81%E6%9D%BF%E6%83%B37000%E5%9D%97%E6%8C%96%E6%9D%8E%E4%BD%B3%E7%90%A6) — 201.2万 · 热
+2. [颜宁Nature论文共同通讯作者回应质疑](https://s.weibo.com/weibo?q=%23%E9%A2%9C%E5%AE%81Nature%E8%AE%BA%E6%96%87%E5%85%B1%E5%90%8C%E9%80%9A%E8%AE%AF%E4%BD%9C%E8%80%85%E5%9B%9E%E5%BA%94%E8%B4%A8%E7%96%91%23) — 94.1万
+3. [良法善治](https://s.weibo.com/weibo?q=%E8%89%AF%E6%B3%95%E5%96%84%E6%B2%BB) — 75.9万
+4. [司美格鲁肽或降八成痴呆风险](https://s.weibo.com/weibo?q=%E5%8F%B8%E7%BE%8E%E6%A0%BC%E9%B2%81%E8%82%BD%E6%88%96%E9%99%8D%E5%85%AB%E6%88%90%E7%97%B4%E5%91%86%E9%A3%8E%E9%99%A9) — 75.2万 · 新
+5. [FSD 推送](https://s.weibo.com/weibo?q=FSD+%E6%8E%A8%E9%80%81) — 54.6万 · 新
+6. [加油时不要让一次加满](https://s.weibo.com/weibo?q=%23%E5%8A%A0%E6%B2%B9%E6%97%B6%E4%B8%8D%E8%A6%81%E8%AE%A9%E4%B8%80%E6%AC%A1%E5%8A%A0%E6%BB%A1%23) — 51.4万
+7. [九阳股份否认收购腾讯阿里](https://s.weibo.com/weibo?q=%23%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%E5%90%A6%E8%AE%A4%E6%94%B6%E8%B4%AD%E8%85%BE%E8%AE%AF%E9%98%BF%E9%87%8C%23) — 43.1万 · 新
+8. [黄仁勋频现无语表情包](https://s.weibo.com/weibo?q=%23%E9%BB%84%E4%BB%81%E5%8B%8B%E9%A2%91%E7%8E%B0%E6%97%A0%E8%AF%AD%E8%A1%A8%E6%83%85%E5%8C%85%23) — 34.2万 · 新
+9. [两京十五日豆瓣分型](https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E8%B1%86%E7%93%A3%E5%88%86%E5%9E%8B%23) — 28.1万 · 剧集
+10. [俄罗斯一核中心发生严重意外](https://s.weibo.com/weibo?q=%23%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E6%A0%B8%E4%B8%AD%E5%BF%83%E5%8F%91%E7%94%9F%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96%23) — 28万 · 新
 
 ### 抖音
 
 1. [王楚钦3:0郭勇](https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A63:0%E9%83%AD%E5%8B%87) — 1210.4万
 2. [阿什拉夫当选非洲最佳球员](https://www.douyin.com/search/%E9%98%BF%E4%BB%80%E6%8B%89%E5%A4%AB%E5%BD%93%E9%80%89%E9%9D%9E%E6%B4%B2%E6%9C%80%E4%BD%B3%E7%90%83%E5%91%98) — 1180.3万
-3. [我国海洋油气实现逆势稳增](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E6%B5%B7%E6%B4%8B%E6%B2%B9%E6%B0%94%E5%AE%9E%E7%8E%B0%E9%80%86%E5%8A%BF%E7%A8%B3%E5%A2%9E) — 1150.5万
-4. [玩这项目像钻进滚筒洗衣机](https://www.douyin.com/search/%E7%8E%A9%E8%BF%99%E9%A1%B9%E7%9B%AE%E5%83%8F%E9%92%BB%E8%BF%9B%E6%BB%9A%E7%AD%92%E6%B4%97%E8%A1%A3%E6%9C%BA) — 1138.9万
-5. [哈尔滨真面包树让麻雀吃上自助](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%9C%9F%E9%9D%A2%E5%8C%85%E6%A0%91%E8%AE%A9%E9%BA%BB%E9%9B%80%E5%90%83%E4%B8%8A%E8%87%AA%E5%8A%A9) — 1054.5万
-6. [金正恩参观天津港](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E6%B8%AF) — 1052.1万
-7. [AI女主米珂穿搭走进现实](https://www.douyin.com/search/AI%E5%A5%B3%E4%B8%BB%E7%B1%B3%E7%8F%82%E7%A9%BF%E6%90%AD%E8%B5%B0%E8%BF%9B%E7%8E%B0%E5%AE%9E) — 940万
-8. [我就这样暴力长开](https://www.douyin.com/search/%E6%88%91%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80) — 935.9万
-9. [英超切尔西2:1胜水晶宫](https://www.douyin.com/search/%E8%8B%B1%E8%B6%85%E5%88%87%E5%B0%94%E8%A5%BF2:1%E8%83%9C%E6%B0%B4%E6%99%B6%E5%AE%AB) — 934.5万
-10. [76人119:103战胜掘金](https://www.douyin.com/search/76%E4%BA%BA119:103%E6%88%98%E8%83%9C%E6%8E%98%E9%87%91) — 918.9万
+3. [一汽大众宝来停产停售](https://www.douyin.com/search/%E4%B8%80%E6%B1%BD%E5%A4%A7%E4%BC%97%E5%AE%9D%E6%9D%A5%E5%81%9C%E4%BA%A7%E5%81%9C%E5%94%AE) — 1164.6万
+4. [我国海洋油气实现逆势稳增](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E6%B5%B7%E6%B4%8B%E6%B2%B9%E6%B0%94%E5%AE%9E%E7%8E%B0%E9%80%86%E5%8A%BF%E7%A8%B3%E5%A2%9E) — 1150.5万
+5. [张安达6:1赵心童](https://www.douyin.com/search/%E5%BC%A0%E5%AE%89%E8%BE%BE6:1%E8%B5%B5%E5%BF%83%E7%AB%A5) — 1139.5万
+6. [玩这项目像钻进滚筒洗衣机](https://www.douyin.com/search/%E7%8E%A9%E8%BF%99%E9%A1%B9%E7%9B%AE%E5%83%8F%E9%92%BB%E8%BF%9B%E6%BB%9A%E7%AD%92%E6%B4%97%E8%A1%A3%E6%9C%BA) — 1138.9万
+7. [中餐申遗背后的多重文化内核](https://www.douyin.com/search/%E4%B8%AD%E9%A4%90%E7%94%B3%E9%81%97%E8%83%8C%E5%90%8E%E7%9A%84%E5%A4%9A%E9%87%8D%E6%96%87%E5%8C%96%E5%86%85%E6%A0%B8) — 1115.7万
+8. [当我2026年还坚持古早审美](https://www.douyin.com/search/%E5%BD%93%E6%88%912026%E5%B9%B4%E8%BF%98%E5%9D%9A%E6%8C%81%E5%8F%A4%E6%97%A9%E5%AE%A1%E7%BE%8E) — 1110.2万
+9. [哈尔滨真面包树让麻雀吃上自助](https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%9C%9F%E9%9D%A2%E5%8C%85%E6%A0%91%E8%AE%A9%E9%BA%BB%E9%9B%80%E5%90%83%E4%B8%8A%E8%87%AA%E5%8A%A9) — 1054.5万
+10. [金正恩参观天津港](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E6%B8%AF) — 1052.1万
 
 ### 小红书
 
