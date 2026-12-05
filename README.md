@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-05 10:42**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-05 19:14**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [沈海高速一隧道发生事故致22死](https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E4%B8%80%E9%9A%A7%E9%81%93%E5%8F%91%E7%94%9F%E4%BA%8B%E6%95%85%E8%87%B422%E6%AD%BB%23) — 1268.7万 · 爆
-2. [华人厨师遭美未成年围殴身亡](https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E7%BE%8E%E6%9C%AA%E6%88%90%E5%B9%B4%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%23) — 215.4万 · 新
-3. [中国人好好吃饭被全世界看到了](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%A5%BD%E5%A5%BD%E5%90%83%E9%A5%AD%E8%A2%AB%E5%85%A8%E4%B8%96%E7%95%8C%E7%9C%8B%E5%88%B0%E4%BA%86%23) — 169.2万 · 新
-4. [致26死隧道事故逃生者在隧道内狂奔](https://s.weibo.com/weibo?q=%23%E8%87%B426%E6%AD%BB%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E9%80%83%E7%94%9F%E8%80%85%E5%9C%A8%E9%9A%A7%E9%81%93%E5%86%85%E7%8B%82%E5%A5%94%23) — 82.6万 · 新
-5. [宁德福鼎隧道火情已扑灭](https://s.weibo.com/weibo?q=%23%E5%AE%81%E5%BE%B7%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E7%81%AB%E6%83%85%E5%B7%B2%E6%89%91%E7%81%AD%23) — 71.7万 · 新
-6. [唐嫣新剧一个月房贷还八万](https://s.weibo.com/weibo?q=%23%E5%94%90%E5%AB%A3%E6%96%B0%E5%89%A7%E4%B8%80%E4%B8%AA%E6%9C%88%E6%88%BF%E8%B4%B7%E8%BF%98%E5%85%AB%E4%B8%87%23) — 49.5万 · 热
-7. [父母去儿子家像客人](https://s.weibo.com/weibo?q=%E7%88%B6%E6%AF%8D%E5%8E%BB%E5%84%BF%E5%AD%90%E5%AE%B6%E5%83%8F%E5%AE%A2%E4%BA%BA) — 36万 · 新
-8. [歼35A当着全场记者的镜头隐身消失](https://s.weibo.com/weibo?q=%23%E6%AD%BC35A%E5%BD%93%E7%9D%80%E5%85%A8%E5%9C%BA%E8%AE%B0%E8%80%85%E7%9A%84%E9%95%9C%E5%A4%B4%E9%9A%90%E8%BA%AB%E6%B6%88%E5%A4%B1%23) — 34万
-9. [4岁男孩被姐姐踢中腹部意外发现肿瘤](https://s.weibo.com/weibo?q=%234%E5%B2%81%E7%94%B7%E5%AD%A9%E8%A2%AB%E5%A7%90%E5%A7%90%E8%B8%A2%E4%B8%AD%E8%85%B9%E9%83%A8%E6%84%8F%E5%A4%96%E5%8F%91%E7%8E%B0%E8%82%BF%E7%98%A4%23) — 25.9万
-10. [给许飞把脉的丁晓说许飞一直硬撑](https://s.weibo.com/weibo?q=%E7%BB%99%E8%AE%B8%E9%A3%9E%E6%8A%8A%E8%84%89%E7%9A%84%E4%B8%81%E6%99%93%E8%AF%B4%E8%AE%B8%E9%A3%9E%E4%B8%80%E7%9B%B4%E7%A1%AC%E6%92%91) — 25.2万 · 新
+2. [沈海高速隧道事故5人被控制](https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%855%E4%BA%BA%E8%A2%AB%E6%8E%A7%E5%88%B6%23) — 287万 · 新
+3. [华人厨师遭美未成年围殴身亡](https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E7%BE%8E%E6%9C%AA%E6%88%90%E5%B9%B4%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%23) — 215.4万 · 新
+4. [中国人好好吃饭被全世界看到了](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%A5%BD%E5%A5%BD%E5%90%83%E9%A5%AD%E8%A2%AB%E5%85%A8%E4%B8%96%E7%95%8C%E7%9C%8B%E5%88%B0%E4%BA%86%23) — 169.2万 · 新
+5. [越南人想2500元玩深圳一周](https://s.weibo.com/weibo?q=%E8%B6%8A%E5%8D%97%E4%BA%BA%E6%83%B32500%E5%85%83%E7%8E%A9%E6%B7%B1%E5%9C%B3%E4%B8%80%E5%91%A8) — 161.6万 · 新
+6. [我国构建起时速400公里高速列车技术体系](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%9E%84%E5%BB%BA%E8%B5%B7%E6%97%B6%E9%80%9F400%E5%85%AC%E9%87%8C%E9%AB%98%E9%80%9F%E5%88%97%E8%BD%A6%E6%8A%80%E6%9C%AF%E4%BD%93%E7%B3%BB%23) — 124.3万
+7. [沈海事故幸存者称想下车被司机拒绝](https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E4%BA%8B%E6%95%85%E5%B9%B8%E5%AD%98%E8%80%85%E7%A7%B0%E6%83%B3%E4%B8%8B%E8%BD%A6%E8%A2%AB%E5%8F%B8%E6%9C%BA%E6%8B%92%E7%BB%9D%23) — 121.1万 · 新
+8. [天霸首发应该不会变动](https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%9C%B8%E9%A6%96%E5%8F%91%E5%BA%94%E8%AF%A5%E4%B8%8D%E4%BC%9A%E5%8F%98%E5%8A%A8%23) — 114.7万 · 新
+9. [尖叫之夜内场](https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%86%85%E5%9C%BA) — 114.4万 · 新
+10. [致26死隧道事故逃生者在隧道内狂奔](https://s.weibo.com/weibo?q=%23%E8%87%B426%E6%AD%BB%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E9%80%83%E7%94%9F%E8%80%85%E5%9C%A8%E9%9A%A7%E9%81%93%E5%86%85%E7%8B%82%E5%A5%94%23) — 82.6万 · 新
 
 ### 抖音
 
 1. [吴宜泽6:2墨菲晋级四强](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD6:2%E5%A2%A8%E8%8F%B2%E6%99%8B%E7%BA%A7%E5%9B%9B%E5%BC%BA) — 1217.3万
-2. [特斯拉FSD面向中国大陆开放](https://www.douyin.com/search/%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%9D%A2%E5%90%91%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E5%BC%80%E6%94%BE) — 1142.7万
-3. [俄罗斯一核中心突发“严重意外”](https://www.douyin.com/search/%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E6%A0%B8%E4%B8%AD%E5%BF%83%E7%AA%81%E5%8F%91%E2%80%9C%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96%E2%80%9D) — 1141.4万
-4. [勇毅前行开新局](https://www.douyin.com/search/%E5%8B%87%E6%AF%85%E5%89%8D%E8%A1%8C%E5%BC%80%E6%96%B0%E5%B1%80) — 1122.9万
-5. [金铲铲棱彩音乐盛典阵容攻略](https://www.douyin.com/search/%E9%87%91%E9%93%B2%E9%93%B2%E6%A3%B1%E5%BD%A9%E9%9F%B3%E4%B9%90%E7%9B%9B%E5%85%B8%E9%98%B5%E5%AE%B9%E6%94%BB%E7%95%A5) — 1087.6万
-6. [美国11月非农就业数据远低于预期](https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD11%E6%9C%88%E9%9D%9E%E5%86%9C%E5%B0%B1%E4%B8%9A%E6%95%B0%E6%8D%AE%E8%BF%9C%E4%BD%8E%E4%BA%8E%E9%A2%84%E6%9C%9F) — 1032万
-7. [中国电力装备提质出海](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%9B%E8%A3%85%E5%A4%87%E6%8F%90%E8%B4%A8%E5%87%BA%E6%B5%B7) — 1031.5万
-8. [蔡天凤案3人被判终身监禁](https://www.douyin.com/search/%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%883%E4%BA%BA%E8%A2%AB%E5%88%A4%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81) — 1023.2万
-9. [福建隧道火灾已致26死](https://www.douyin.com/search/%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E5%B7%B2%E8%87%B426%E6%AD%BB) — 985.5万
-10. [星布谷地正式上线](https://www.douyin.com/search/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E6%AD%A3%E5%BC%8F%E4%B8%8A%E7%BA%BF) — 913.4万
+2. [隧道内起火应该怎么办](https://www.douyin.com/search/%E9%9A%A7%E9%81%93%E5%86%85%E8%B5%B7%E7%81%AB%E5%BA%94%E8%AF%A5%E6%80%8E%E4%B9%88%E5%8A%9E) — 1160.1万
+3. [沈海高速隧道起火事故被挂牌督办](https://www.douyin.com/search/%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E8%A2%AB%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E) — 1154.4万
+4. [特斯拉FSD面向中国大陆开放](https://www.douyin.com/search/%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%9D%A2%E5%90%91%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E5%BC%80%E6%94%BE) — 1142.7万
+5. [俄罗斯一核中心突发“严重意外”](https://www.douyin.com/search/%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E6%A0%B8%E4%B8%AD%E5%BF%83%E7%AA%81%E5%8F%91%E2%80%9C%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96%E2%80%9D) — 1141.4万
+6. [世界最快高铁列车完成设计定型](https://www.douyin.com/search/%E4%B8%96%E7%95%8C%E6%9C%80%E5%BF%AB%E9%AB%98%E9%93%81%E5%88%97%E8%BD%A6%E5%AE%8C%E6%88%90%E8%AE%BE%E8%AE%A1%E5%AE%9A%E5%9E%8B) — 1135.7万
+7. [沈海高速隧道事故滞留车辆已疏散](https://www.douyin.com/search/%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E6%BB%9E%E7%95%99%E8%BD%A6%E8%BE%86%E5%B7%B2%E7%96%8F%E6%95%A3) — 1126.7万
+8. [勇毅前行开新局](https://www.douyin.com/search/%E5%8B%87%E6%AF%85%E5%89%8D%E8%A1%8C%E5%BC%80%E6%96%B0%E5%B1%80) — 1122.9万
+9. [金铲铲棱彩音乐盛典阵容攻略](https://www.douyin.com/search/%E9%87%91%E9%93%B2%E9%93%B2%E6%A3%B1%E5%BD%A9%E9%9F%B3%E4%B9%90%E7%9B%9B%E5%85%B8%E9%98%B5%E5%AE%B9%E6%94%BB%E7%95%A5) — 1087.6万
+10. [看不出化了妆的伪素颜](https://www.douyin.com/search/%E7%9C%8B%E4%B8%8D%E5%87%BA%E5%8C%96%E4%BA%86%E5%A6%86%E7%9A%84%E4%BC%AA%E7%B4%A0%E9%A2%9C) — 1033.8万
 
 ### 小红书
 
