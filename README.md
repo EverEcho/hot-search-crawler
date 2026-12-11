@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-11 12:48**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-12 06:28**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [希尔顿千金嫌保姆点54美元龙虾](https://s.weibo.com/weibo?q=%E5%B8%8C%E5%B0%94%E9%A1%BF%E5%8D%83%E9%87%91%E5%AB%8C%E4%BF%9D%E5%A7%86%E7%82%B954%E7%BE%8E%E5%85%83%E9%BE%99%E8%99%BE) — 179.7万 · 新
-2. [始祖鸟回应情侣购物被销售夸儿子真帅](https://s.weibo.com/weibo?q=%23%E5%A7%8B%E7%A5%96%E9%B8%9F%E5%9B%9E%E5%BA%94%E6%83%85%E4%BE%A3%E8%B4%AD%E7%89%A9%E8%A2%AB%E9%94%80%E5%94%AE%E5%A4%B8%E5%84%BF%E5%AD%90%E7%9C%9F%E5%B8%85%23) — 115.7万 · 新
-3. [明年经济工作这些内容与你我有关](https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E8%BF%99%E4%BA%9B%E5%86%85%E5%AE%B9%E4%B8%8E%E4%BD%A0%E6%88%91%E6%9C%89%E5%85%B3%23) — 107.1万
-4. [中央定调生育政策](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96%23) — 102.5万 · 热
-5. [双人成行2](https://s.weibo.com/weibo?q=%E5%8F%8C%E4%BA%BA%E6%88%90%E8%A1%8C2) — 66.1万 · 新
-6. [TGA获奖汇总](https://s.weibo.com/weibo?q=%23TGA%E8%8E%B7%E5%A5%96%E6%B1%87%E6%80%BB%23) — 50.4万 · 新
-7. [山姆称闲鱼150元会员进不去不负责](https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86%E7%A7%B0%E9%97%B2%E9%B1%BC150%E5%85%83%E4%BC%9A%E5%91%98%E8%BF%9B%E4%B8%8D%E5%8E%BB%E4%B8%8D%E8%B4%9F%E8%B4%A3%23) — 47.4万 · 新
-8. [青稚主动和suk换位置](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%B8%BB%E5%8A%A8%E5%92%8Csuk%E6%8D%A2%E4%BD%8D%E7%BD%AE%23) — 46.2万 · 新
-9. [陆毅女儿央视采访落落大方](https://s.weibo.com/weibo?q=%23%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E5%A4%AE%E8%A7%86%E9%87%87%E8%AE%BF%E8%90%BD%E8%90%BD%E5%A4%A7%E6%96%B9%23) — 30.6万 · 演出
-10. [喜人奇妙夜3](https://s.weibo.com/weibo?q=%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C3) — 30.6万 · 新
+1. [网友喊话茶百道下架苹果糖](https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E5%96%8A%E8%AF%9D%E8%8C%B6%E7%99%BE%E9%81%93%E4%B8%8B%E6%9E%B6%E8%8B%B9%E6%9E%9C%E7%B3%96%23) — 41.8万 · 热
+2. [闪婚后丈夫发现妻子患精神分裂症](https://s.weibo.com/weibo?q=%23%E9%97%AA%E5%A9%9A%E5%90%8E%E4%B8%88%E5%A4%AB%E5%8F%91%E7%8E%B0%E5%A6%BB%E5%AD%90%E6%82%A3%E7%B2%BE%E7%A5%9E%E5%88%86%E8%A3%82%E7%97%87%23) — 30.7万 · 热
+3. [我国汽车前11月出口首破千万辆](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%89%8D11%E6%9C%88%E5%87%BA%E5%8F%A3%E9%A6%96%E7%A0%B4%E5%8D%83%E4%B8%87%E8%BE%86%23) — 24.8万
+4. [广东一家8口吃鱼生6人惹上肝吸虫](https://s.weibo.com/weibo?q=%23%E5%B9%BF%E4%B8%9C%E4%B8%80%E5%AE%B68%E5%8F%A3%E5%90%83%E9%B1%BC%E7%94%9F6%E4%BA%BA%E6%83%B9%E4%B8%8A%E8%82%9D%E5%90%B8%E8%99%AB%23) — 14.2万
+5. [声生不息全员串许飞](https://s.weibo.com/weibo?q=%23%E5%A3%B0%E7%94%9F%E4%B8%8D%E6%81%AF%E5%85%A8%E5%91%98%E4%B8%B2%E8%AE%B8%E9%A3%9E%23) — 12万 · 综艺
+6. [很少发烧的人是免疫力好还是差](https://s.weibo.com/weibo?q=%23%E5%BE%88%E5%B0%91%E5%8F%91%E7%83%A7%E7%9A%84%E4%BA%BA%E6%98%AF%E5%85%8D%E7%96%AB%E5%8A%9B%E5%A5%BD%E8%BF%98%E6%98%AF%E5%B7%AE%23) — 11.4万 · 热
+7. [张萌吃鱼生感染肝吸虫](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E5%90%83%E9%B1%BC%E7%94%9F%E6%84%9F%E6%9F%93%E8%82%9D%E5%90%B8%E8%99%AB%23) — 11万 · 热
+8. [刘宇宁展示十公分高跟鞋](https://s.weibo.com/weibo?q=%23%E5%88%98%E5%AE%87%E5%AE%81%E5%B1%95%E7%A4%BA%E5%8D%81%E5%85%AC%E5%88%86%E9%AB%98%E8%B7%9F%E9%9E%8B%23) — 6.8万
+9. [什么是肝吸虫](https://s.weibo.com/weibo?q=%23%E4%BB%80%E4%B9%88%E6%98%AF%E8%82%9D%E5%90%B8%E8%99%AB%23) — 5.7万
+10. [娄底南站一女子衣服被夹遭高铁拖行](https://s.weibo.com/weibo?q=%23%E5%A8%84%E5%BA%95%E5%8D%97%E7%AB%99%E4%B8%80%E5%A5%B3%E5%AD%90%E8%A1%A3%E6%9C%8D%E8%A2%AB%E5%A4%B9%E9%81%AD%E9%AB%98%E9%93%81%E6%8B%96%E8%A1%8C%23) — 5.7万
 
 ### 抖音
 
-1. [影之刃零获TGA最佳动作游戏](https://www.douyin.com/search/%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E5%8A%A8%E4%BD%9C%E6%B8%B8%E6%88%8F) — 1190.1万
-2. [残阵活塞大胜76人](https://www.douyin.com/search/%E6%AE%8B%E9%98%B5%E6%B4%BB%E5%A1%9E%E5%A4%A7%E8%83%9C76%E4%BA%BA) — 1176.1万
-3. [2026何以中国理想都城](https://www.douyin.com/search/2026%E4%BD%95%E4%BB%A5%E4%B8%AD%E5%9B%BD%E7%90%86%E6%83%B3%E9%83%BD%E5%9F%8E) — 1151.6万
-4. [天津迎来了真正的宣发期](https://www.douyin.com/search/%E5%A4%A9%E6%B4%A5%E8%BF%8E%E6%9D%A5%E4%BA%86%E7%9C%9F%E6%AD%A3%E7%9A%84%E5%AE%A3%E5%8F%91%E6%9C%9F) — 1151.5万
-5. [发改委宣布油价本次不作调整](https://www.douyin.com/search/%E5%8F%91%E6%94%B9%E5%A7%94%E5%AE%A3%E5%B8%83%E6%B2%B9%E4%BB%B7%E6%9C%AC%E6%AC%A1%E4%B8%8D%E4%BD%9C%E8%B0%83%E6%95%B4) — 1068.3万
-6. [新疆三文鱼这回鲜到眼前了](https://www.douyin.com/search/%E6%96%B0%E7%96%86%E4%B8%89%E6%96%87%E9%B1%BC%E8%BF%99%E5%9B%9E%E9%B2%9C%E5%88%B0%E7%9C%BC%E5%89%8D%E4%BA%86) — 1047.8万
-7. [内塔尼亚胡下台意味着什么](https://www.douyin.com/search/%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88) — 925万
-8. [用非遗好物接住新年好运](https://www.douyin.com/search/%E7%94%A8%E9%9D%9E%E9%81%97%E5%A5%BD%E7%89%A9%E6%8E%A5%E4%BD%8F%E6%96%B0%E5%B9%B4%E5%A5%BD%E8%BF%90) — 911.5万
-9. [冬天一起去汤泉咕嘟咕嘟](https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E4%B8%80%E8%B5%B7%E5%8E%BB%E6%B1%A4%E6%B3%89%E5%92%95%E5%98%9F%E5%92%95%E5%98%9F) — 888.6万
-10. [抖王杯S3投票开启](https://www.douyin.com/search/%E6%8A%96%E7%8E%8B%E6%9D%AFS3%E6%8A%95%E7%A5%A8%E5%BC%80%E5%90%AF) — 878.4万
+1. [习近平将赴美出席G20峰会](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E8%B5%B4%E7%BE%8E%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A) — 1160.3万
+2. [第十六届中国航展](https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95) — 1146.8万
+3. [金砖国家治国理政研讨会举办](https://www.douyin.com/search/%E9%87%91%E7%A0%96%E5%9B%BD%E5%AE%B6%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%A0%94%E8%AE%A8%E4%BC%9A%E4%B8%BE%E5%8A%9E) — 1145.4万
+4. [AG战胜VIT晋级决赛](https://www.douyin.com/search/AG%E6%88%98%E8%83%9CVIT%E6%99%8B%E7%BA%A7%E5%86%B3%E8%B5%9B) — 1145.3万
+5. [四六级作文预测](https://www.douyin.com/search/%E5%9B%9B%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87%E9%A2%84%E6%B5%8B) — 1084.8万
+6. [DYG官宣钟意加入](https://www.douyin.com/search/DYG%E5%AE%98%E5%AE%A3%E9%92%9F%E6%84%8F%E5%8A%A0%E5%85%A5) — 1083.1万
+7. [内塔尼亚胡下台意味着什么](https://www.douyin.com/search/%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88) — 969万
+8. [AI续写炎帝在大千世界的故事](https://www.douyin.com/search/AI%E7%BB%AD%E5%86%99%E7%82%8E%E5%B8%9D%E5%9C%A8%E5%A4%A7%E5%8D%83%E4%B8%96%E7%95%8C%E7%9A%84%E6%95%85%E4%BA%8B) — 967万
+9. [黄河石林的弯挡不住上进的心](https://www.douyin.com/search/%E9%BB%84%E6%B2%B3%E7%9F%B3%E6%9E%97%E7%9A%84%E5%BC%AF%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%8A%E8%BF%9B%E7%9A%84%E5%BF%83) — 943.2万
+10. [盘点航展多国飞行队名场面](https://www.douyin.com/search/%E7%9B%98%E7%82%B9%E8%88%AA%E5%B1%95%E5%A4%9A%E5%9B%BD%E9%A3%9E%E8%A1%8C%E9%98%9F%E5%90%8D%E5%9C%BA%E9%9D%A2) — 943.1万
 
 ### 小红书
 
@@ -52,7 +52,7 @@
 9. [原来古诗词里的河南真的存在](https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8) — 727.8万 · 热
 10. [蒸出了奶香爆米花馒头](https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4) — 716.2万 · 热
 
-[完整快照](data/latest-hourly.json) · [今日归档](archives/2026-12-11.md)
+[完整快照](data/latest-hourly.json) · [今日归档](archives/2026-12-12.md)
 <!-- END HOTSEARCH -->
 
 ## 特性
