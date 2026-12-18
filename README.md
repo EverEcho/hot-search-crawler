@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-18 05:32**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-18 09:01**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [一天三顿热饭把德国女友逼疯了](https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF%E4%BA%86) — 64.3万
-2. [发明这个攒钱法的人是天才](https://s.weibo.com/weibo?q=%E5%8F%91%E6%98%8E%E8%BF%99%E4%B8%AA%E6%94%92%E9%92%B1%E6%B3%95%E7%9A%84%E4%BA%BA%E6%98%AF%E5%A4%A9%E6%89%8D) — 47.4万
-3. [中国高水平开放释放澎湃新动能](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E9%AB%98%E6%B0%B4%E5%B9%B3%E5%BC%80%E6%94%BE%E9%87%8A%E6%94%BE%E6%BE%8E%E6%B9%83%E6%96%B0%E5%8A%A8%E8%83%BD%23) — 37.3万
-4. [苹果收紧Apple账户限制](https://s.weibo.com/weibo?q=%23%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6%23) — 35.7万 · 新
-5. [后会友期正片删光文王线](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%AD%A3%E7%89%87%E5%88%A0%E5%85%89%E6%96%87%E7%8E%8B%E7%BA%BF%23) — 27.8万 · 新
-6. [宇树科技35亿买理财研发不足3亿](https://s.weibo.com/weibo?q=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%8035%E4%BA%BF%E4%B9%B0%E7%90%86%E8%B4%A2%E7%A0%94%E5%8F%91%E4%B8%8D%E8%B6%B33%E4%BA%BF) — 23.4万
-7. [死亡数月被发现中国留学生长期独居](https://s.weibo.com/weibo?q=%23%E6%AD%BB%E4%BA%A1%E6%95%B0%E6%9C%88%E8%A2%AB%E5%8F%91%E7%8E%B0%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E9%95%BF%E6%9C%9F%E7%8B%AC%E5%B1%85%23) — 21.4万
-8. [雪中悍刀行](https://s.weibo.com/weibo?q=%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C) — 20.5万
-9. [霍震霆卸任港奥委会会长霍启刚接棒](https://s.weibo.com/weibo?q=%23%E9%9C%8D%E9%9C%87%E9%9C%86%E5%8D%B8%E4%BB%BB%E6%B8%AF%E5%A5%A5%E5%A7%94%E4%BC%9A%E4%BC%9A%E9%95%BF%E9%9C%8D%E5%90%AF%E5%88%9A%E6%8E%A5%E6%A3%92%23) — 20.3万
-10. [歌手2027名单](https://s.weibo.com/weibo?q=%23%E6%AD%8C%E6%89%8B2027%E5%90%8D%E5%8D%95%23) — 20.3万 · 综艺
+1. [上海女子买54元彩票中1717万大奖](https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%A5%B3%E5%AD%90%E4%B9%B054%E5%85%83%E5%BD%A9%E7%A5%A8%E4%B8%AD1717%E4%B8%87%E5%A4%A7%E5%A5%96%23) — 115.6万
+2. [女子被领导叫乖宝5年确诊抑郁](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E8%A2%AB%E9%A2%86%E5%AF%BC%E5%8F%AB%E4%B9%96%E5%AE%9D5%E5%B9%B4%E7%A1%AE%E8%AF%8A%E6%8A%91%E9%83%81%23) — 93.2万 · 新
+3. [统筹好近中远期发展](https://s.weibo.com/weibo?q=%23%E7%BB%9F%E7%AD%B9%E5%A5%BD%E8%BF%91%E4%B8%AD%E8%BF%9C%E6%9C%9F%E5%8F%91%E5%B1%95%23) — 68.1万
+4. [白小纯凌杀被通知延期](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%87%8C%E6%9D%80%E8%A2%AB%E9%80%9A%E7%9F%A5%E5%BB%B6%E6%9C%9F) — 67.7万 · 新
+5. [一天三顿热饭把德国女友逼疯了](https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF%E4%BA%86) — 64.3万
+6. [智驾免费将成历史](https://s.weibo.com/weibo?q=%E6%99%BA%E9%A9%BE%E5%85%8D%E8%B4%B9%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2) — 62.4万
+7. [杨紫内娱唯一拥有四大平台顶级爆剧](https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E5%86%85%E5%A8%B1%E5%94%AF%E4%B8%80%E6%8B%A5%E6%9C%89%E5%9B%9B%E5%A4%A7%E5%B9%B3%E5%8F%B0%E9%A1%B6%E7%BA%A7%E7%88%86%E5%89%A7%23) — 56.5万
+8. [LGD老板回应凌杀比赛争议](https://s.weibo.com/weibo?q=%23LGD%E8%80%81%E6%9D%BF%E5%9B%9E%E5%BA%94%E5%87%8C%E6%9D%80%E6%AF%94%E8%B5%9B%E4%BA%89%E8%AE%AE%23) — 50.5万 · 沸
+9. [发明这个攒钱法的人是天才](https://s.weibo.com/weibo?q=%E5%8F%91%E6%98%8E%E8%BF%99%E4%B8%AA%E6%94%92%E9%92%B1%E6%B3%95%E7%9A%84%E4%BA%BA%E6%98%AF%E5%A4%A9%E6%89%8D) — 47.4万
+10. [羊年春晚主题不飙生僻字](https://s.weibo.com/weibo?q=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E4%B8%BB%E9%A2%98%E4%B8%8D%E9%A3%99%E7%94%9F%E5%83%BB%E5%AD%97) — 46.5万 · 新
 
 ### 抖音
 
 1. [卢拉回应拒绝签署G20宣言](https://www.douyin.com/search/%E5%8D%A2%E6%8B%89%E5%9B%9E%E5%BA%94%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2G20%E5%AE%A3%E8%A8%80) — 1112.5万
 2. [东北冰浮堪称抗冻挑战](https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E5%86%B0%E6%B5%AE%E5%A0%AA%E7%A7%B0%E6%8A%97%E5%86%BB%E6%8C%91%E6%88%98) — 1095.4万
-3. [数看2026三农成绩单](https://www.douyin.com/search/%E6%95%B0%E7%9C%8B2026%E4%B8%89%E5%86%9C%E6%88%90%E7%BB%A9%E5%8D%95) — 1073.1万
-4. [东北猫冬美食大赏](https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E7%8C%AB%E5%86%AC%E7%BE%8E%E9%A3%9F%E5%A4%A7%E8%B5%8F) — 1065.2万
-5. [抖音热点记忆2026](https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%83%AD%E7%82%B9%E8%AE%B0%E5%BF%862026) — 1038.3万
-6. [2026旅行收官特别鸣谢](https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%94%B6%E5%AE%98%E7%89%B9%E5%88%AB%E9%B8%A3%E8%B0%A2) — 969.4万
-7. [菲律宾副总统莎拉被弹劾](https://www.douyin.com/search/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%89%AF%E6%80%BB%E7%BB%9F%E8%8E%8E%E6%8B%89%E8%A2%AB%E5%BC%B9%E5%8A%BE) — 851.7万
-8. [展示我的跨年穿搭](https://www.douyin.com/search/%E5%B1%95%E7%A4%BA%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD) — 838.8万
-9. [我国团队刷新超导转变温度纪录](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E5%9B%A2%E9%98%9F%E5%88%B7%E6%96%B0%E8%B6%85%E5%AF%BC%E8%BD%AC%E5%8F%98%E6%B8%A9%E5%BA%A6%E7%BA%AA%E5%BD%95) — 829.6万
-10. [湖北将再迎大范围雨雪天气](https://www.douyin.com/search/%E6%B9%96%E5%8C%97%E5%B0%86%E5%86%8D%E8%BF%8E%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA%E5%A4%A9%E6%B0%94) — 816.6万
+3. [伦纳德接受左膝关节镜手术](https://www.douyin.com/search/%E4%BC%A6%E7%BA%B3%E5%BE%B7%E6%8E%A5%E5%8F%97%E5%B7%A6%E8%86%9D%E5%85%B3%E8%8A%82%E9%95%9C%E6%89%8B%E6%9C%AF) — 1087.8万
+4. [数看2026三农成绩单](https://www.douyin.com/search/%E6%95%B0%E7%9C%8B2026%E4%B8%89%E5%86%9C%E6%88%90%E7%BB%A9%E5%8D%95) — 1087.1万
+5. [吴宜泽4:0张安达](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD4:0%E5%BC%A0%E5%AE%89%E8%BE%BE) — 1074万
+6. [东北猫冬美食大赏](https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E7%8C%AB%E5%86%AC%E7%BE%8E%E9%A3%9F%E5%A4%A7%E8%B5%8F) — 1065.2万
+7. [抖音热点记忆2026](https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%83%AD%E7%82%B9%E8%AE%B0%E5%BF%862026) — 1038.3万
+8. [美股三大指数大幅收涨](https://www.douyin.com/search/%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B0%E5%A4%A7%E5%B9%85%E6%94%B6%E6%B6%A8) — 1018.6万
+9. [2026旅行收官特别鸣谢](https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%94%B6%E5%AE%98%E7%89%B9%E5%88%AB%E9%B8%A3%E8%B0%A2) — 969.4万
+10. [我国团队刷新超导转变温度纪录](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E5%9B%A2%E9%98%9F%E5%88%B7%E6%96%B0%E8%B6%85%E5%AF%BC%E8%BD%AC%E5%8F%98%E6%B8%A9%E5%BA%A6%E7%BA%AA%E5%BD%95) — 883.7万
 
 ### 小红书
 
