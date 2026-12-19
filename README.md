@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-20 02:55**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-20 06:36**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [好声音学员伍佳丽离世](https://s.weibo.com/weibo?q=%23%E5%A5%BD%E5%A3%B0%E9%9F%B3%E5%AD%A6%E5%91%98%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%A6%BB%E4%B8%96%23) — 37万 · 热
-2. [日本上空出现大量乌鸦宛如末日景象](https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E4%B8%8A%E7%A9%BA%E5%87%BA%E7%8E%B0%E5%A4%A7%E9%87%8F%E4%B9%8C%E9%B8%A6%E5%AE%9B%E5%A6%82%E6%9C%AB%E6%97%A5%E6%99%AF%E8%B1%A1%23) — 36.2万 · 热
+1. [日本上空出现大量乌鸦宛如末日景象](https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E4%B8%8A%E7%A9%BA%E5%87%BA%E7%8E%B0%E5%A4%A7%E9%87%8F%E4%B9%8C%E9%B8%A6%E5%AE%9B%E5%A6%82%E6%9C%AB%E6%97%A5%E6%99%AF%E8%B1%A1%23) — 47.8万 · 热
+2. [好声音学员伍佳丽离世](https://s.weibo.com/weibo?q=%23%E5%A5%BD%E5%A3%B0%E9%9F%B3%E5%AD%A6%E5%91%98%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%A6%BB%E4%B8%96%23) — 37万 · 热
 3. [中国在G20发出强音](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%9C%A8G20%E5%8F%91%E5%87%BA%E5%BC%BA%E9%9F%B3%23) — 33.4万
 4. [白小纯输了](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BE%93%E4%BA%86) — 32.5万 · 热
-5. [特朗普称中国台湾让台当局气急败坏](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E8%AE%A9%E5%8F%B0%E5%BD%93%E5%B1%80%E6%B0%94%E6%80%A5%E8%B4%A5%E5%9D%8F%23) — 16.2万
-6. [唐艺昕瘦成这样了礼服还勒](https://s.weibo.com/weibo?q=%E5%94%90%E8%89%BA%E6%98%95%E7%98%A6%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%E7%A4%BC%E6%9C%8D%E8%BF%98%E5%8B%92) — 15.4万 · 热
-7. [兰香如故一晚拿了8个奖](https://s.weibo.com/weibo?q=%23%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%E4%B8%80%E6%99%9A%E6%8B%BF%E4%BA%868%E4%B8%AA%E5%A5%96%23) — 13.6万 · 盛典
-8. [笔记本电脑价格涨疯了商家愁死了](https://s.weibo.com/weibo?q=%23%E7%AC%94%E8%AE%B0%E6%9C%AC%E7%94%B5%E8%84%91%E4%BB%B7%E6%A0%BC%E6%B6%A8%E7%96%AF%E4%BA%86%E5%95%86%E5%AE%B6%E6%84%81%E6%AD%BB%E4%BA%86%23) — 13.1万
-9. [金鹅荣誉没有尚公主](https://s.weibo.com/weibo?q=%23%E9%87%91%E9%B9%85%E8%8D%A3%E8%AA%89%E6%B2%A1%E6%9C%89%E5%B0%9A%E5%85%AC%E4%B8%BB%23) — 10.8万
-10. [奶奶床上铺了32层床单](https://s.weibo.com/weibo?q=%E5%A5%B6%E5%A5%B6%E5%BA%8A%E4%B8%8A%E9%93%BA%E4%BA%8632%E5%B1%82%E5%BA%8A%E5%8D%95) — 10.7万
+5. [中国以自身发展为世界提供新机遇](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BB%A5%E8%87%AA%E8%BA%AB%E5%8F%91%E5%B1%95%E4%B8%BA%E4%B8%96%E7%95%8C%E6%8F%90%E4%BE%9B%E6%96%B0%E6%9C%BA%E9%81%87%23) — 28.4万
+6. [特朗普称中国台湾让台当局气急败坏](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E8%AE%A9%E5%8F%B0%E5%BD%93%E5%B1%80%E6%B0%94%E6%80%A5%E8%B4%A5%E5%9D%8F%23) — 16.2万 · 热
+7. [唐艺昕瘦成这样了礼服还勒](https://s.weibo.com/weibo?q=%E5%94%90%E8%89%BA%E6%98%95%E7%98%A6%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%E7%A4%BC%E6%9C%8D%E8%BF%98%E5%8B%92) — 15.4万 · 热
+8. [兰香如故一晚拿了8个奖](https://s.weibo.com/weibo?q=%23%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%E4%B8%80%E6%99%9A%E6%8B%BF%E4%BA%868%E4%B8%AA%E5%A5%96%23) — 13.6万 · 盛典
+9. [笔记本电脑价格涨疯了商家愁死了](https://s.weibo.com/weibo?q=%23%E7%AC%94%E8%AE%B0%E6%9C%AC%E7%94%B5%E8%84%91%E4%BB%B7%E6%A0%BC%E6%B6%A8%E7%96%AF%E4%BA%86%E5%95%86%E5%AE%B6%E6%84%81%E6%AD%BB%E4%BA%86%23) — 13.1万
+10. [金鹅荣誉没有尚公主](https://s.weibo.com/weibo?q=%23%E9%87%91%E9%B9%85%E8%8D%A3%E8%AA%89%E6%B2%A1%E6%9C%89%E5%B0%9A%E5%85%AC%E4%B8%BB%23) — 10.8万
 
 ### 抖音
 
@@ -32,12 +32,12 @@
 2. [2026最值得打卡的机位](https://www.douyin.com/search/2026%E6%9C%80%E5%80%BC%E5%BE%97%E6%89%93%E5%8D%A1%E7%9A%84%E6%9C%BA%E4%BD%8D) — 1199.6万
 3. [农业强链激发乡村新活力](https://www.douyin.com/search/%E5%86%9C%E4%B8%9A%E5%BC%BA%E9%93%BE%E6%BF%80%E5%8F%91%E4%B9%A1%E6%9D%91%E6%96%B0%E6%B4%BB%E5%8A%9B) — 1172.9万
 4. [特朗普警告韩国不给钱就撤军](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E8%AD%A6%E5%91%8A%E9%9F%A9%E5%9B%BD%E4%B8%8D%E7%BB%99%E9%92%B1%E5%B0%B1%E6%92%A4%E5%86%9B) — 1142万
-5. [2027考研开考](https://www.douyin.com/search/2027%E8%80%83%E7%A0%94%E5%BC%80%E8%80%83) — 1075万
-6. [不小心拍出了人生街拍](https://www.douyin.com/search/%E4%B8%8D%E5%B0%8F%E5%BF%83%E6%8B%8D%E5%87%BA%E4%BA%86%E4%BA%BA%E7%94%9F%E8%A1%97%E6%8B%8D) — 1050.5万
-7. [抖音非遗年终大赏来了](https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%B9%B4%E7%BB%88%E5%A4%A7%E8%B5%8F%E6%9D%A5%E4%BA%86) — 939.3万
-8. [这届网友开始自己手搓春晚短片](https://www.douyin.com/search/%E8%BF%99%E5%B1%8A%E7%BD%91%E5%8F%8B%E5%BC%80%E5%A7%8B%E8%87%AA%E5%B7%B1%E6%89%8B%E6%90%93%E6%98%A5%E6%99%9A%E7%9F%AD%E7%89%87) — 939.3万
-9. [剑出鞘恩怨了谁笑](https://www.douyin.com/search/%E5%89%91%E5%87%BA%E9%9E%98%E6%81%A9%E6%80%A8%E4%BA%86%E8%B0%81%E7%AC%91) — 937.3万
-10. [西湖初雪美成古风壁纸](https://www.douyin.com/search/%E8%A5%BF%E6%B9%96%E5%88%9D%E9%9B%AA%E7%BE%8E%E6%88%90%E5%8F%A4%E9%A3%8E%E5%A3%81%E7%BA%B8) — 936.4万
+5. [八国外长发表涉海湾局势联合声明](https://www.douyin.com/search/%E5%85%AB%E5%9B%BD%E5%A4%96%E9%95%BF%E5%8F%91%E8%A1%A8%E6%B6%89%E6%B5%B7%E6%B9%BE%E5%B1%80%E5%8A%BF%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E) — 1126.4万
+6. [2027考研开考](https://www.douyin.com/search/2027%E8%80%83%E7%A0%94%E5%BC%80%E8%80%83) — 1075万
+7. [不小心拍出了人生街拍](https://www.douyin.com/search/%E4%B8%8D%E5%B0%8F%E5%BF%83%E6%8B%8D%E5%87%BA%E4%BA%86%E4%BA%BA%E7%94%9F%E8%A1%97%E6%8B%8D) — 1050.5万
+8. [抖音非遗年终大赏来了](https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%B9%B4%E7%BB%88%E5%A4%A7%E8%B5%8F%E6%9D%A5%E4%BA%86) — 939.3万
+9. [这届网友开始自己手搓春晚短片](https://www.douyin.com/search/%E8%BF%99%E5%B1%8A%E7%BD%91%E5%8F%8B%E5%BC%80%E5%A7%8B%E8%87%AA%E5%B7%B1%E6%89%8B%E6%90%93%E6%98%A5%E6%99%9A%E7%9F%AD%E7%89%87) — 939.3万
+10. [西湖初雪美成古风壁纸](https://www.douyin.com/search/%E8%A5%BF%E6%B9%96%E5%88%9D%E9%9B%AA%E7%BE%8E%E6%88%90%E5%8F%A4%E9%A3%8E%E5%A3%81%E7%BA%B8) — 938万
 
 ### 小红书
 
