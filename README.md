@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-21 10:43**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-21 17:46**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [上海出租车司机称收入明显增加](https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%A7%B0%E6%94%B6%E5%85%A5%E6%98%8E%E6%98%BE%E5%A2%9E%E5%8A%A0%23) — 109.5万
-2. [上海交通委回应清退几万辆网约车](https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A7%94%E5%9B%9E%E5%BA%94%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6) — 82.1万 · 新
-3. [PEL 领域](https://s.weibo.com/weibo?q=PEL+%E9%A2%86%E5%9F%9F) — 63.3万 · 沸
-4. [火鸟六号衔云归纪实影像](https://s.weibo.com/weibo?q=%23%E7%81%AB%E9%B8%9F%E5%85%AD%E5%8F%B7%E8%A1%94%E4%BA%91%E5%BD%92%E7%BA%AA%E5%AE%9E%E5%BD%B1%E5%83%8F%23) — 61.5万 · 新
-5. [佘诗曼母亲去世](https://s.weibo.com/weibo?q=%23%E4%BD%98%E8%AF%97%E6%9B%BC%E6%AF%8D%E4%BA%B2%E5%8E%BB%E4%B8%96%23) — 57.8万 · 热
-6. [花3万多装的楼梯像满地掉头发](https://s.weibo.com/weibo?q=%E8%8A%B13%E4%B8%87%E5%A4%9A%E8%A3%85%E7%9A%84%E6%A5%BC%E6%A2%AF%E5%83%8F%E6%BB%A1%E5%9C%B0%E6%8E%89%E5%A4%B4%E5%8F%91) — 48.1万
-7. [PEL按闹分配处罚太傲慢](https://s.weibo.com/weibo?q=PEL%E6%8C%89%E9%97%B9%E5%88%86%E9%85%8D%E5%A4%84%E7%BD%9A%E5%A4%AA%E5%82%B2%E6%85%A2) — 43.7万 · 新
-8. [老虎踩塌冰面乱七八糟地跑了](https://s.weibo.com/weibo?q=%23%E8%80%81%E8%99%8E%E8%B8%A9%E5%A1%8C%E5%86%B0%E9%9D%A2%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E5%9C%B0%E8%B7%91%E4%BA%86%23) — 43.4万
-9. [多位艺人没绷住](https://s.weibo.com/weibo?q=%E5%A4%9A%E4%BD%8D%E8%89%BA%E4%BA%BA%E6%B2%A1%E7%BB%B7%E4%BD%8F) — 43.2万 · 新
-10. [2026星光大赏VIP之星](https://s.weibo.com/weibo?q=2026%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8FVIP%E4%B9%8B%E6%98%9F) — 42.5万 · 盛典
+1. [中国篮协2人被查](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%AF%AE%E5%8D%8F2%E4%BA%BA%E8%A2%AB%E6%9F%A5%23) — 113.1万 · 新
+2. [上海出租车司机称收入明显增加](https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%A7%B0%E6%94%B6%E5%85%A5%E6%98%8E%E6%98%BE%E5%A2%9E%E5%8A%A0%23) — 109.5万
+3. [上海交通委回应清退几万辆网约车](https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A7%94%E5%9B%9E%E5%BA%94%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6) — 82.1万 · 新
+4. [AG领域风波不能一罚了之](https://s.weibo.com/weibo?q=%23AG%E9%A2%86%E5%9F%9F%E9%A3%8E%E6%B3%A2%E4%B8%8D%E8%83%BD%E4%B8%80%E7%BD%9A%E4%BA%86%E4%B9%8B%23) — 81.9万
+5. [我国成功发射卫星互联网低轨32组卫星](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E5%8D%AB%E6%98%9F%E4%BA%92%E8%81%94%E7%BD%91%E4%BD%8E%E8%BD%A832%E7%BB%84%E5%8D%AB%E6%98%9F%23) — 67.4万
+6. [王菲拒绝陈奕迅合唱邀请](https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%8F%B2%E6%8B%92%E7%BB%9D%E9%99%88%E5%A5%95%E8%BF%85%E5%90%88%E5%94%B1%E9%82%80%E8%AF%B7%23) — 65.4万 · 新
+7. [PEL 领域](https://s.weibo.com/weibo?q=PEL+%E9%A2%86%E5%9F%9F) — 63.3万 · 沸
+8. [宝马5系降价促销](https://s.weibo.com/weibo?q=%E5%AE%9D%E9%A9%AC5%E7%B3%BB%E9%99%8D%E4%BB%B7%E4%BF%83%E9%94%80) — 63.1万 · 新
+9. [火鸟六号衔云归纪实影像](https://s.weibo.com/weibo?q=%23%E7%81%AB%E9%B8%9F%E5%85%AD%E5%8F%B7%E8%A1%94%E4%BA%91%E5%BD%92%E7%BA%AA%E5%AE%9E%E5%BD%B1%E5%83%8F%23) — 61.5万 · 新
+10. [佘诗曼母亲去世](https://s.weibo.com/weibo?q=%23%E4%BD%98%E8%AF%97%E6%9B%BC%E6%AF%8D%E4%BA%B2%E5%8E%BB%E4%B8%96%23) — 57.8万 · 热
 
 ### 抖音
 
@@ -37,7 +37,7 @@
 7. [阿森纳3:2击败曼联](https://www.douyin.com/search/%E9%98%BF%E6%A3%AE%E7%BA%B33:2%E5%87%BB%E8%B4%A5%E6%9B%BC%E8%81%94) — 1170万
 8. [六张网培育经济新动能](https://www.douyin.com/search/%E5%85%AD%E5%BC%A0%E7%BD%91%E5%9F%B9%E8%82%B2%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%8A%A8%E8%83%BD) — 1153.9万
 9. [冬至就爱这一口糯叽叽](https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E5%B0%B1%E7%88%B1%E8%BF%99%E4%B8%80%E5%8F%A3%E7%B3%AF%E5%8F%BD%E5%8F%BD) — 1140.8万
-10. [江寻千学习竹海飞人](https://www.douyin.com/search/%E6%B1%9F%E5%AF%BB%E5%8D%83%E5%AD%A6%E4%B9%A0%E7%AB%B9%E6%B5%B7%E9%A3%9E%E4%BA%BA) — 1083.5万
+10. [勇士116:101逆转雄鹿](https://www.douyin.com/search/%E5%8B%87%E5%A3%AB116:101%E9%80%86%E8%BD%AC%E9%9B%84%E9%B9%BF) — 1109.7万
 
 ### 小红书
 
