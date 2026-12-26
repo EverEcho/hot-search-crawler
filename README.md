@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-26 11:26**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-26 18:39**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [后会友期节目组太傲慢了](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23) — 113.6万 · 热
-2. [校方回应乡镇女教师厕所烧炭身亡](https://s.weibo.com/weibo?q=%23%E6%A0%A1%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23) — 83.2万 · 新
-3. [30项硬举措护航民营经济](https://s.weibo.com/weibo?q=%2330%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%23) — 66.8万 · 新
-4. [麦当劳回应河南餐厅暂停营业](https://s.weibo.com/weibo?q=%23%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%9B%9E%E5%BA%94%E6%B2%B3%E5%8D%97%E9%A4%90%E5%8E%85%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A%23) — 51.5万
-5. [22岁乡镇女教师厕所烧炭身亡](https://s.weibo.com/weibo?q=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1) — 47.3万 · 新
-6. [在编教师直播间大肆宣扬教师身份](https://s.weibo.com/weibo?q=%23%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E7%9B%B4%E6%92%AD%E9%97%B4%E5%A4%A7%E8%82%86%E5%AE%A3%E6%89%AC%E6%95%99%E5%B8%88%E8%BA%AB%E4%BB%BD%23) — 44.8万
-7. [郑合惠子任宥纶官宣恋情了](https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%AE%98%E5%AE%A3%E6%81%8B%E6%83%85%E4%BA%86%23) — 41.2万 · 新
-8. [我是家乡代言人](https://s.weibo.com/weibo?q=%23%E6%88%91%E6%98%AF%E5%AE%B6%E4%B9%A1%E4%BB%A3%E8%A8%80%E4%BA%BA%23) — 40.3万
-9. [厉娜 想和好](https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C+%E6%83%B3%E5%92%8C%E5%A5%BD) — 39.4万 · 热
-10. [中国AI公司拒绝向Anthropic授权](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%23) — 34.4万
+1. [四川泸州地震](https://s.weibo.com/weibo?q=%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%B7%9E%E5%9C%B0%E9%9C%87) — 115.9万 · 热
+2. [后会友期节目组太傲慢了](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23) — 113.6万 · 热
+3. [10元咖啡10元肠粉100块没了](https://s.weibo.com/weibo?q=10%E5%85%83%E5%92%96%E5%95%A110%E5%85%83%E8%82%A0%E7%B2%89100%E5%9D%97%E6%B2%A1%E4%BA%86) — 86.7万
+4. [校方回应乡镇女教师厕所烧炭身亡](https://s.weibo.com/weibo?q=%23%E6%A0%A1%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23) — 83.2万 · 新
+5. [财政加码投资于人厚植民生福祉](https://s.weibo.com/weibo?q=%23%E8%B4%A2%E6%94%BF%E5%8A%A0%E7%A0%81%E6%8A%95%E8%B5%84%E4%BA%8E%E4%BA%BA%E5%8E%9A%E6%A4%8D%E6%B0%91%E7%94%9F%E7%A6%8F%E7%A5%89%23) — 67.1万
+6. [30项硬举措护航民营经济](https://s.weibo.com/weibo?q=%2330%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%23) — 66.8万 · 新
+7. [林更新虞书欣澄清恋情传闻](https://s.weibo.com/weibo?q=%23%E6%9E%97%E6%9B%B4%E6%96%B0%E8%99%9E%E4%B9%A6%E6%AC%A3%E6%BE%84%E6%B8%85%E6%81%8B%E6%83%85%E4%BC%A0%E9%97%BB%23) — 60.8万 · 热
+8. [麦当劳回应河南餐厅暂停营业](https://s.weibo.com/weibo?q=%23%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%9B%9E%E5%BA%94%E6%B2%B3%E5%8D%97%E9%A4%90%E5%8E%85%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A%23) — 51.5万
+9. [豆包反复提醒男子就医查出颅内出血](https://s.weibo.com/weibo?q=%23%E8%B1%86%E5%8C%85%E5%8F%8D%E5%A4%8D%E6%8F%90%E9%86%92%E7%94%B7%E5%AD%90%E5%B0%B1%E5%8C%BB%E6%9F%A5%E5%87%BA%E9%A2%85%E5%86%85%E5%87%BA%E8%A1%80%23) — 48.9万
+10. [22岁乡镇女教师厕所烧炭身亡](https://s.weibo.com/weibo?q=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1) — 47.3万 · 新
 
 ### 抖音
 
@@ -32,12 +32,12 @@
 2. [特朗普将签署芯片管制法案](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%86%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88) — 1178.6万
 3. [王者荣耀S46新赛季优化汇总](https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80S46%E6%96%B0%E8%B5%9B%E5%AD%A3%E4%BC%98%E5%8C%96%E6%B1%87%E6%80%BB) — 1172.8万
 4. [俄乌互指对方违反停火规定](https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E4%BA%92%E6%8C%87%E5%AF%B9%E6%96%B9%E8%BF%9D%E5%8F%8D%E5%81%9C%E7%81%AB%E8%A7%84%E5%AE%9A) — 1168.1万
-5. [热雪新疆e起来](https://www.douyin.com/search/%E7%83%AD%E9%9B%AA%E6%96%B0%E7%96%86e%E8%B5%B7%E6%9D%A5) — 1135.3万
-6. [76人大胜湖人](https://www.douyin.com/search/76%E4%BA%BA%E5%A4%A7%E8%83%9C%E6%B9%96%E4%BA%BA) — 1134.3万
-7. [尼克斯4年2.2亿续约唐斯](https://www.douyin.com/search/%E5%B0%BC%E5%85%8B%E6%96%AF4%E5%B9%B42.2%E4%BA%BF%E7%BB%AD%E7%BA%A6%E5%94%90%E6%96%AF) — 1127.8万
-8. [推动消费扩容提质](https://www.douyin.com/search/%E6%8E%A8%E5%8A%A8%E6%B6%88%E8%B4%B9%E6%89%A9%E5%AE%B9%E6%8F%90%E8%B4%A8) — 1119万
-9. [央行：完善资本市场稳市机制](https://www.douyin.com/search/%E5%A4%AE%E8%A1%8C%EF%BC%9A%E5%AE%8C%E5%96%84%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA%E7%A8%B3%E5%B8%82%E6%9C%BA%E5%88%B6) — 1111.3万
-10. [查看你的抖音2026年度回忆](https://www.douyin.com/search/%E6%9F%A5%E7%9C%8B%E4%BD%A0%E7%9A%84%E6%8A%96%E9%9F%B32026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86) — 1109.3万
+5. [抖王杯S3总决赛](https://www.douyin.com/search/%E6%8A%96%E7%8E%8B%E6%9D%AFS3%E6%80%BB%E5%86%B3%E8%B5%9B) — 1136.2万
+6. [热雪新疆e起来](https://www.douyin.com/search/%E7%83%AD%E9%9B%AA%E6%96%B0%E7%96%86e%E8%B5%B7%E6%9D%A5) — 1135.3万
+7. [76人大胜湖人](https://www.douyin.com/search/76%E4%BA%BA%E5%A4%A7%E8%83%9C%E6%B9%96%E4%BA%BA) — 1134.3万
+8. [尼克斯4年2.2亿续约唐斯](https://www.douyin.com/search/%E5%B0%BC%E5%85%8B%E6%96%AF4%E5%B9%B42.2%E4%BA%BF%E7%BB%AD%E7%BA%A6%E5%94%90%E6%96%AF) — 1127.8万
+9. [推动消费扩容提质](https://www.douyin.com/search/%E6%8E%A8%E5%8A%A8%E6%B6%88%E8%B4%B9%E6%89%A9%E5%AE%B9%E6%8F%90%E8%B4%A8) — 1119万
+10. [惠民生增后劲](https://www.douyin.com/search/%E6%83%A0%E6%B0%91%E7%94%9F%E5%A2%9E%E5%90%8E%E5%8A%B2) — 1115.6万
 
 ### 小红书
 
