@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-27 14:39**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-27 22:02**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [小狗车库被碾死主人称赔钱没多大意义](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%8B%97%E8%BD%A6%E5%BA%93%E8%A2%AB%E7%A2%BE%E6%AD%BB%E4%B8%BB%E4%BA%BA%E7%A7%B0%E8%B5%94%E9%92%B1%E6%B2%A1%E5%A4%9A%E5%A4%A7%E6%84%8F%E4%B9%89%23) — 113.6万
-2. [幽门螺杆菌致癌量排名第一](https://s.weibo.com/weibo?q=%23%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E5%90%8D%E7%AC%AC%E4%B8%80%23) — 107.3万 · 新
-3. [买短途高铁蹭商务座饭将成历史](https://s.weibo.com/weibo?q=%23%E4%B9%B0%E7%9F%AD%E9%80%94%E9%AB%98%E9%93%81%E8%B9%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E9%A5%AD%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2%23) — 82.1万
-4. [多家银企直联账户遭AI攻击](https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB%23) — 81.1万 · 新
-5. [我国近一半人感染幽门螺杆菌](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E8%BF%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E6%84%9F%E6%9F%93%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%23) — 78.1万
-6. [以智能制造激活工业新动能](https://s.weibo.com/weibo?q=%23%E4%BB%A5%E6%99%BA%E8%83%BD%E5%88%B6%E9%80%A0%E6%BF%80%E6%B4%BB%E5%B7%A5%E4%B8%9A%E6%96%B0%E5%8A%A8%E8%83%BD%23) — 77.5万
-7. [郑合惠子任宥纶吵着吵着亲上了](https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%90%B5%E7%9D%80%E5%90%B5%E7%9D%80%E4%BA%B2%E4%B8%8A%E4%BA%86%23) — 75.9万 · 热
-8. [马斯克预测2035工作成爱好](https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E9%A2%84%E6%B5%8B2035%E5%B7%A5%E4%BD%9C%E6%88%90%E7%88%B1%E5%A5%BD) — 75.4万 · 新
-9. [文吉儿嘴型被分析后涨粉4000](https://s.weibo.com/weibo?q=%E6%96%87%E5%90%89%E5%84%BF%E5%98%B4%E5%9E%8B%E8%A2%AB%E5%88%86%E6%9E%90%E5%90%8E%E6%B6%A8%E7%B2%894000) — 73.5万 · 热
-10. [多项硬核举措托稳经济](https://s.weibo.com/weibo?q=%23%E5%A4%9A%E9%A1%B9%E7%A1%AC%E6%A0%B8%E4%B8%BE%E6%8E%AA%E6%89%98%E7%A8%B3%E7%BB%8F%E6%B5%8E%23) — 64万
+1. [天霸刺激杯夺冠](https://s.weibo.com/weibo?q=%E5%A4%A9%E9%9C%B8%E5%88%BA%E6%BF%80%E6%9D%AF%E5%A4%BA%E5%86%A0) — 480.1万 · 新
+2. [青稚FMVP](https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9AFMVP) — 250万 · 新
+3. [小狗车库被碾死主人称赔钱没多大意义](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%8B%97%E8%BD%A6%E5%BA%93%E8%A2%AB%E7%A2%BE%E6%AD%BB%E4%B8%BB%E4%BA%BA%E7%A7%B0%E8%B5%94%E9%92%B1%E6%B2%A1%E5%A4%9A%E5%A4%A7%E6%84%8F%E4%B9%89%23) — 113.6万
+4. [幽门螺杆菌致癌量排名第一](https://s.weibo.com/weibo?q=%23%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E5%90%8D%E7%AC%AC%E4%B8%80%23) — 107.3万 · 新
+5. [中国空间站有位在轨两年的老员工](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99%E6%9C%89%E4%BD%8D%E5%9C%A8%E8%BD%A8%E4%B8%A4%E5%B9%B4%E7%9A%84%E8%80%81%E5%91%98%E5%B7%A5%23) — 105.6万 · 新
+6. [马家班吃鸡](https://s.weibo.com/weibo?q=%E9%A9%AC%E5%AE%B6%E7%8F%AD%E5%90%83%E9%B8%A1) — 100.7万 · 新
+7. [买短途高铁蹭商务座饭将成历史](https://s.weibo.com/weibo?q=%23%E4%B9%B0%E7%9F%AD%E9%80%94%E9%AB%98%E9%93%81%E8%B9%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E9%A5%AD%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2%23) — 82.1万
+8. [多家银企直联账户遭AI攻击](https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB%23) — 81.1万 · 新
+9. [我国近一半人感染幽门螺杆菌](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E8%BF%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E6%84%9F%E6%9F%93%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%23) — 78.1万
+10. [以智能制造激活工业新动能](https://s.weibo.com/weibo?q=%23%E4%BB%A5%E6%99%BA%E8%83%BD%E5%88%B6%E9%80%A0%E6%BF%80%E6%B4%BB%E5%B7%A5%E4%B8%9A%E6%96%B0%E5%8A%A8%E8%83%BD%23) — 77.5万
 
 ### 抖音
 
