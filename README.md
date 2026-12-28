@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-28 20:33**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-29 07:02**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [男子为讨吉利在新房放烟花女儿气炸](https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E4%B8%BA%E8%AE%A8%E5%90%89%E5%88%A9%E5%9C%A8%E6%96%B0%E6%88%BF%E6%94%BE%E7%83%9F%E8%8A%B1%E5%A5%B3%E5%84%BF%E6%B0%94%E7%82%B8%23) — 153.1万 · 热
-2. [美国打击古巴](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23) — 119万 · 沸
-3. [曝后会友期2原班人马](https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F2%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC%23) — 89.1万 · 新
-4. [陕西34岁高中教师坠亡](https://s.weibo.com/weibo?q=%23%E9%99%95%E8%A5%BF34%E5%B2%81%E9%AB%98%E4%B8%AD%E6%95%99%E5%B8%88%E5%9D%A0%E4%BA%A1%23) — 87.8万 · 新
-5. [16岁女生持刀伤人被抓](https://s.weibo.com/weibo?q=%2316%E5%B2%81%E5%A5%B3%E7%94%9F%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E8%A2%AB%E6%8A%93%23) — 75.7万 · 热
-6. [冬季户外运动释放文旅消费新活力](https://s.weibo.com/weibo?q=%23%E5%86%AC%E5%AD%A3%E6%88%B7%E5%A4%96%E8%BF%90%E5%8A%A8%E9%87%8A%E6%94%BE%E6%96%87%E6%97%85%E6%B6%88%E8%B4%B9%E6%96%B0%E6%B4%BB%E5%8A%9B%23) — 71.1万 · 新
-7. [提升全民科学素质实施方案来了](https://s.weibo.com/weibo?q=%23%E6%8F%90%E5%8D%87%E5%85%A8%E6%B0%91%E7%A7%91%E5%AD%A6%E7%B4%A0%E8%B4%A8%E5%AE%9E%E6%96%BD%E6%96%B9%E6%A1%88%E6%9D%A5%E4%BA%86%23) — 69.2万 · 新
-8. [宋雨琦竟然和关晓彤看起来差不多高](https://s.weibo.com/weibo?q=%23%E5%AE%8B%E9%9B%A8%E7%90%A6%E7%AB%9F%E7%84%B6%E5%92%8C%E5%85%B3%E6%99%93%E5%BD%A4%E7%9C%8B%E8%B5%B7%E6%9D%A5%E5%B7%AE%E4%B8%8D%E5%A4%9A%E9%AB%98%23) — 66万 · 新
-9. [梁靖崑趴下给王楚钦让位](https://s.weibo.com/weibo?q=%23%E6%A2%81%E9%9D%96%E5%B4%91%E8%B6%B4%E4%B8%8B%E7%BB%99%E7%8E%8B%E6%A5%9A%E9%92%A6%E8%AE%A9%E4%BD%8D%23) — 54.7万
-10. [古巴宣布将予以军事回应](https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E5%B0%86%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94%23) — 51.4万 · 新
+1. [山姆499元羊毛大衣被抢断货](https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7%23) — 64万 · 热
+2. [美国对古巴敌对政策根源](https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%95%8C%E5%AF%B9%E6%94%BF%E7%AD%96%E6%A0%B9%E6%BA%90) — 48万
+3. [我国黑土地体检指标不断转优](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E9%BB%91%E5%9C%9F%E5%9C%B0%E4%BD%93%E6%A3%80%E6%8C%87%E6%A0%87%E4%B8%8D%E6%96%AD%E8%BD%AC%E4%BC%98%23) — 37.8万
+4. [刘浩存终于要演古装剧了吗](https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E7%BB%88%E4%BA%8E%E8%A6%81%E6%BC%94%E5%8F%A4%E8%A3%85%E5%89%A7%E4%BA%86%E5%90%97%23) — 21.5万 · 新
+5. [美国打击古巴](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23) — 15万
+6. [33天霸培养了青稚两年多三年不亏](https://s.weibo.com/weibo?q=%2333%E5%A4%A9%E9%9C%B8%E5%9F%B9%E5%85%BB%E4%BA%86%E9%9D%92%E7%A8%9A%E4%B8%A4%E5%B9%B4%E5%A4%9A%E4%B8%89%E5%B9%B4%E4%B8%8D%E4%BA%8F%23) — 13.2万 · 新
+7. [古巴与美国断交](https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4%23) — 10万
+8. [环球足球奖](https://s.weibo.com/weibo?q=%E7%8E%AF%E7%90%83%E8%B6%B3%E7%90%83%E5%A5%96) — 9.5万
+9. [美国逼迫古巴作出实质性妥协](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E9%80%BC%E8%BF%AB%E5%8F%A4%E5%B7%B4%E4%BD%9C%E5%87%BA%E5%AE%9E%E8%B4%A8%E6%80%A7%E5%A6%A5%E5%8D%8F%23) — 9.3万
+10. [复仇者联盟5](https://s.weibo.com/weibo?q=%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5) — 9.3万 · 电影
 
 ### 抖音
 
-1. [特朗普称不会签署芯片管制法案](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%8D%E4%BC%9A%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88) — 1187.9万
-2. [俄乌停火结束恢复互袭](https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E5%81%9C%E7%81%AB%E7%BB%93%E6%9D%9F%E6%81%A2%E5%A4%8D%E4%BA%92%E8%A2%AD) — 1163.9万
-3. [古巴称已做好应对侵略准备](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E7%A7%B0%E5%B7%B2%E5%81%9A%E5%A5%BD%E5%BA%94%E5%AF%B9%E4%BE%B5%E7%95%A5%E5%87%86%E5%A4%87) — 1163.2万
-4. [美国打击古巴](https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4) — 1143.6万
-5. [山东魏桥2026乒超男团夺冠](https://www.douyin.com/search/%E5%B1%B1%E4%B8%9C%E9%AD%8F%E6%A1%A52026%E4%B9%92%E8%B6%85%E7%94%B7%E5%9B%A2%E5%A4%BA%E5%86%A0) — 1143.4万
-6. [三个关键字看中国之“进”](https://www.douyin.com/search/%E4%B8%89%E4%B8%AA%E5%85%B3%E9%94%AE%E5%AD%97%E7%9C%8B%E4%B8%AD%E5%9B%BD%E4%B9%8B%E2%80%9C%E8%BF%9B%E2%80%9D) — 1141.1万
-7. [我国AI词元调用量半年再翻倍](https://www.douyin.com/search/%E6%88%91%E5%9B%BDAI%E8%AF%8D%E5%85%83%E8%B0%83%E7%94%A8%E9%87%8F%E5%8D%8A%E5%B9%B4%E5%86%8D%E7%BF%BB%E5%80%8D) — 1139.1万
-8. [交换一个被真心打动的时刻](https://www.douyin.com/search/%E4%BA%A4%E6%8D%A2%E4%B8%80%E4%B8%AA%E8%A2%AB%E7%9C%9F%E5%BF%83%E6%89%93%E5%8A%A8%E7%9A%84%E6%97%B6%E5%88%BB) — 1120.3万
-9. [晒晒我的年度妆容盘点](https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A6%86%E5%AE%B9%E7%9B%98%E7%82%B9) — 1100.6万
-10. [江西省委原常委任珠峰被查](https://www.douyin.com/search/%E6%B1%9F%E8%A5%BF%E7%9C%81%E5%A7%94%E5%8E%9F%E5%B8%B8%E5%A7%94%E4%BB%BB%E7%8F%A0%E5%B3%B0%E8%A2%AB%E6%9F%A5) — 1081万
+1. [美国打击古巴](https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4) — 1166.2万
+2. [古巴宣布与美国断交](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4) — 1147.1万
+3. [中国制造进阶记](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E8%BF%9B%E9%98%B6%E8%AE%B0) — 1139.2万
+4. [详解美国对古巴动手的背后](https://www.douyin.com/search/%E8%AF%A6%E8%A7%A3%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%89%8B%E7%9A%84%E8%83%8C%E5%90%8E) — 1115万
+5. [古巴：将对美国予以军事回应](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%EF%BC%9A%E5%B0%86%E5%AF%B9%E7%BE%8E%E5%9B%BD%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94) — 1040.4万
+6. [跨年夜跟着烟花环游世界](https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%B7%9F%E7%9D%80%E7%83%9F%E8%8A%B1%E7%8E%AF%E6%B8%B8%E4%B8%96%E7%95%8C) — 1018.9万
+7. [一口烟火味总结这一年](https://www.douyin.com/search/%E4%B8%80%E5%8F%A3%E7%83%9F%E7%81%AB%E5%91%B3%E6%80%BB%E7%BB%93%E8%BF%99%E4%B8%80%E5%B9%B4) — 898.2万
+8. [古巴谴责美军袭击](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%86%9B%E8%A2%AD%E5%87%BB) — 885.3万
+9. [47岁大叔把砍柴拍成武侠片](https://www.douyin.com/search/47%E5%B2%81%E5%A4%A7%E5%8F%94%E6%8A%8A%E7%A0%8D%E6%9F%B4%E6%8B%8D%E6%88%90%E6%AD%A6%E4%BE%A0%E7%89%87) — 864.8万
+10. [铁头敲诈勒索案二审维持原判](https://www.douyin.com/search/%E9%93%81%E5%A4%B4%E6%95%B2%E8%AF%88%E5%8B%92%E7%B4%A2%E6%A1%88%E4%BA%8C%E5%AE%A1%E7%BB%B4%E6%8C%81%E5%8E%9F%E5%88%A4) — 862.3万
 
 ### 小红书
 
@@ -52,7 +52,7 @@
 9. [原来古诗词里的河南真的存在](https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8) — 727.8万 · 热
 10. [蒸出了奶香爆米花馒头](https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4) — 716.2万 · 热
 
-[完整快照](data/latest-hourly.json) · [今日归档](archives/2026-12-28.md)
+[完整快照](data/latest-hourly.json) · [今日归档](archives/2026-12-29.md)
 <!-- END HOTSEARCH -->
 
 ## 特性
