@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-30 10:17**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-30 17:57**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [长生被儿子嫌弃是傻子](https://s.weibo.com/weibo?q=%23%E9%95%BF%E7%94%9F%E8%A2%AB%E5%84%BF%E5%AD%90%E5%AB%8C%E5%BC%83%E6%98%AF%E5%82%BB%E5%AD%90%23) — 109.6万 · 热
-2. [追梦结束14年勇士生涯](https://s.weibo.com/weibo?q=%23%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF%23) — 77.3万 · 新
-3. [一组数据感知中国经济发展活力](https://s.weibo.com/weibo?q=%23%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B%23) — 76.9万
-4. [后会友期回门宴开始录制](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%9B%9E%E9%97%A8%E5%AE%B4%E5%BC%80%E5%A7%8B%E5%BD%95%E5%88%B6%23) — 76.9万 · 综艺
-5. [文科生从月薪6k到年包35万](https://s.weibo.com/weibo?q=%E6%96%87%E7%A7%91%E7%94%9F%E4%BB%8E%E6%9C%88%E8%96%AA6k%E5%88%B0%E5%B9%B4%E5%8C%8535%E4%B8%87) — 76.5万
-6. [内娱拍不出的上位感AI短剧给了](https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86%23) — 76万 · 热
-7. [浓眉勇士](https://s.weibo.com/weibo?q=%23%E6%B5%93%E7%9C%89%E5%8B%87%E5%A3%AB%23) — 75.8万
-8. [杨瀚森 G联赛](https://s.weibo.com/weibo?q=%E6%9D%A8%E7%80%9A%E6%A3%AE+G%E8%81%94%E8%B5%9B) — 75.1万 · 新
-9. [SK艾特浪花辞树](https://s.weibo.com/weibo?q=SK%E8%89%BE%E7%89%B9%E6%B5%AA%E8%8A%B1%E8%BE%9E%E6%A0%91) — 74.8万
-10. [皮尔斯回怼追梦没那么爱你](https://s.weibo.com/weibo?q=%E7%9A%AE%E5%B0%94%E6%96%AF%E5%9B%9E%E6%80%BC%E8%BF%BD%E6%A2%A6%E6%B2%A1%E9%82%A3%E4%B9%88%E7%88%B1%E4%BD%A0) — 74.6万 · 新
+1. [白虎宫百万吞咽功能受损](https://s.weibo.com/weibo?q=%23%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E5%90%9E%E5%92%BD%E5%8A%9F%E8%83%BD%E5%8F%97%E6%8D%9F%23) — 140.4万 · 热
+2. [长生被儿子嫌弃是傻子](https://s.weibo.com/weibo?q=%23%E9%95%BF%E7%94%9F%E8%A2%AB%E5%84%BF%E5%AD%90%E5%AB%8C%E5%BC%83%E6%98%AF%E5%82%BB%E5%AD%90%23) — 109.6万 · 热
+3. [女子公筷吃散装区面食超市整盆销毁](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%85%AC%E7%AD%B7%E5%90%83%E6%95%A3%E8%A3%85%E5%8C%BA%E9%9D%A2%E9%A3%9F%E8%B6%85%E5%B8%82%E6%95%B4%E7%9B%86%E9%94%80%E6%AF%81%23) — 98.9万 · 新
+4. [China热词照见开放中国](https://s.weibo.com/weibo?q=%23China%E7%83%AD%E8%AF%8D%E7%85%A7%E8%A7%81%E5%BC%80%E6%94%BE%E4%B8%AD%E5%9B%BD%23) — 91.1万 · 新
+5. [李嘉格与男友领证](https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%98%89%E6%A0%BC%E4%B8%8E%E7%94%B7%E5%8F%8B%E9%A2%86%E8%AF%81%23) — 84.5万 · 热
+6. [追梦结束14年勇士生涯](https://s.weibo.com/weibo?q=%23%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF%23) — 77.3万 · 新
+7. [一组数据感知中国经济发展活力](https://s.weibo.com/weibo?q=%23%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B%23) — 76.9万
+8. [后会友期回门宴开始录制](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%9B%9E%E9%97%A8%E5%AE%B4%E5%BC%80%E5%A7%8B%E5%BD%95%E5%88%B6%23) — 76.9万 · 综艺
+9. [文科生从月薪6k到年包35万](https://s.weibo.com/weibo?q=%E6%96%87%E7%A7%91%E7%94%9F%E4%BB%8E%E6%9C%88%E8%96%AA6k%E5%88%B0%E5%B9%B4%E5%8C%8535%E4%B8%87) — 76.5万
+10. [内娱拍不出的上位感AI短剧给了](https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86%23) — 76万 · 热
 
 ### 抖音
 
@@ -35,9 +35,9 @@
 5. [节前消费市场热起来了](https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86) — 1136.1万
 6. [小蛋糕才是糕手跨年硬通货](https://www.douyin.com/search/%E5%B0%8F%E8%9B%8B%E7%B3%95%E6%89%8D%E6%98%AF%E7%B3%95%E6%89%8B%E8%B7%A8%E5%B9%B4%E7%A1%AC%E9%80%9A%E8%B4%A7) — 1133.6万
 7. [年末将至请健康请幸福请顺利](https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E5%B0%86%E8%87%B3%E8%AF%B7%E5%81%A5%E5%BA%B7%E8%AF%B7%E5%B9%B8%E7%A6%8F%E8%AF%B7%E9%A1%BA%E5%88%A9) — 1108.1万
-8. [2026不扫兴2027更尽兴](https://www.douyin.com/search/2026%E4%B8%8D%E6%89%AB%E5%85%B42027%E6%9B%B4%E5%B0%BD%E5%85%B4) — 1075.3万
-9. [AI诗人演唱会你听过吗](https://www.douyin.com/search/AI%E8%AF%97%E4%BA%BA%E6%BC%94%E5%94%B1%E4%BC%9A%E4%BD%A0%E5%90%AC%E8%BF%87%E5%90%97) — 943.4万
-10. [运动员年度总结时间到](https://www.douyin.com/search/%E8%BF%90%E5%8A%A8%E5%91%98%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93%E6%97%B6%E9%97%B4%E5%88%B0) — 942.9万
+8. [我国财政金融促内需组合拳来了](https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E8%B4%A2%E6%94%BF%E9%87%91%E8%9E%8D%E4%BF%83%E5%86%85%E9%9C%80%E7%BB%84%E5%90%88%E6%8B%B3%E6%9D%A5%E4%BA%86) — 1106.7万
+9. [明年哪些消费能享“国补”](https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E5%93%AA%E4%BA%9B%E6%B6%88%E8%B4%B9%E8%83%BD%E4%BA%AB%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D) — 1099.1万
+10. [2026不扫兴2027更尽兴](https://www.douyin.com/search/2026%E4%B8%8D%E6%89%AB%E5%85%B42027%E6%9B%B4%E5%B0%BD%E5%85%B4) — 1075.3万
 
 ### 小红书
 
