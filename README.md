@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-31 08:08**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-31 15:28**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [这种后背痛不是肩周炎是心梗](https://s.weibo.com/weibo?q=%23%E8%BF%99%E7%A7%8D%E5%90%8E%E8%83%8C%E7%97%9B%E4%B8%8D%E6%98%AF%E8%82%A9%E5%91%A8%E7%82%8E%E6%98%AF%E5%BF%83%E6%A2%97%23) — 108.5万
-2. [科技巨头承认破坏性扫描纸质书训练AI](https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23) — 77.3万
-3. [节前市场供应丰富消费持续升温](https://s.weibo.com/weibo?q=%23%E8%8A%82%E5%89%8D%E5%B8%82%E5%9C%BA%E4%BE%9B%E5%BA%94%E4%B8%B0%E5%AF%8C%E6%B6%88%E8%B4%B9%E6%8C%81%E7%BB%AD%E5%8D%87%E6%B8%A9%23) — 61.3万
-4. [金价700多专柜1000多的原因](https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7700%E5%A4%9A%E4%B8%93%E6%9F%9C1000%E5%A4%9A%E7%9A%84%E5%8E%9F%E5%9B%A0%23) — 40.9万
-5. [医生谈小羊蹄美甲健康风险](https://s.weibo.com/weibo?q=%23%E5%8C%BB%E7%94%9F%E8%B0%88%E5%B0%8F%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E5%81%A5%E5%BA%B7%E9%A3%8E%E9%99%A9%23) — 36万 · 新
-6. [反诈老陈回应辞职后投资接连亏损](https://s.weibo.com/weibo?q=%23%E5%8F%8D%E8%AF%88%E8%80%81%E9%99%88%E5%9B%9E%E5%BA%94%E8%BE%9E%E8%81%8C%E5%90%8E%E6%8A%95%E8%B5%84%E6%8E%A5%E8%BF%9E%E4%BA%8F%E6%8D%9F%23) — 32.1万 · 新
-7. [现在就出发](https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91) — 31万 · 综艺
-8. [2027新国补来了](https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%9B%BD%E8%A1%A5%E6%9D%A5%E4%BA%86%23) — 30.4万
-9. [越来越多攻击者尝试入侵银行系统](https://s.weibo.com/weibo?q=%23%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E6%94%BB%E5%87%BB%E8%80%85%E5%B0%9D%E8%AF%95%E5%85%A5%E4%BE%B5%E9%93%B6%E8%A1%8C%E7%B3%BB%E7%BB%9F%23) — 30万
-10. [两京对比带火朱亚文朱瞻基](https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%AF%B9%E6%AF%94%E5%B8%A6%E7%81%AB%E6%9C%B1%E4%BA%9A%E6%96%87%E6%9C%B1%E7%9E%BB%E5%9F%BA) — 29.4万 · 新
+1. [跨年节目单](https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95) — 174.9万 · 新
+2. [这种后背痛不是肩周炎是心梗](https://s.weibo.com/weibo?q=%23%E8%BF%99%E7%A7%8D%E5%90%8E%E8%83%8C%E7%97%9B%E4%B8%8D%E6%98%AF%E8%82%A9%E5%91%A8%E7%82%8E%E6%98%AF%E5%BF%83%E6%A2%97%23) — 108.5万
+3. [跨年吃12颗葡萄许愿](https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E5%90%8312%E9%A2%97%E8%91%A1%E8%90%84%E8%AE%B8%E6%84%BF) — 93.7万 · 新
+4. [2026年这些声音值得收藏](https://s.weibo.com/weibo?q=%232026%E5%B9%B4%E8%BF%99%E4%BA%9B%E5%A3%B0%E9%9F%B3%E5%80%BC%E5%BE%97%E6%94%B6%E8%97%8F%23) — 92.8万 · 新
+5. [肖战田曦薇于适站位](https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E7%94%B0%E6%9B%A6%E8%96%87%E4%BA%8E%E9%80%82%E7%AB%99%E4%BD%8D%23) — 92.8万 · 新
+6. [科技巨头承认破坏性扫描纸质书训练AI](https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23) — 77.3万
+7. [节前市场供应丰富消费持续升温](https://s.weibo.com/weibo?q=%23%E8%8A%82%E5%89%8D%E5%B8%82%E5%9C%BA%E4%BE%9B%E5%BA%94%E4%B8%B0%E5%AF%8C%E6%B6%88%E8%B4%B9%E6%8C%81%E7%BB%AD%E5%8D%87%E6%B8%A9%23) — 61.3万
+8. [湖南卫视跨年节目单](https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95) — 57.4万 · 新
+9. [影石高管炮轰大疆](https://s.weibo.com/weibo?q=%23%E5%BD%B1%E7%9F%B3%E9%AB%98%E7%AE%A1%E7%82%AE%E8%BD%B0%E5%A4%A7%E7%96%86%23) — 57.3万
+10. [张萌老公觉得马天宇不下车是脚崴了](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E8%80%81%E5%85%AC%E8%A7%89%E5%BE%97%E9%A9%AC%E5%A4%A9%E5%AE%87%E4%B8%8D%E4%B8%8B%E8%BD%A6%E6%98%AF%E8%84%9A%E5%B4%B4%E4%BA%86%23) — 57.3万 · 新
 
 ### 抖音
 
 1. [总台央视跨年晚会来了](https://www.douyin.com/search/%E6%80%BB%E5%8F%B0%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%9D%A5%E4%BA%86) — 1173.8万
 2. [2026年最后一天](https://www.douyin.com/search/2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9) — 1149.9万
 3. [明年“国补”继续](https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E7%BB%A7%E7%BB%AD) — 1142.1万
-4. [再见2026你好2027](https://www.douyin.com/search/%E5%86%8D%E8%A7%812026%E4%BD%A0%E5%A5%BD2027) — 1129.8万
-5. [古巴驻华大使感谢中方支持](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E6%84%9F%E8%B0%A2%E4%B8%AD%E6%96%B9%E6%94%AF%E6%8C%81) — 1120万
-6. [后来就2027了](https://www.douyin.com/search/%E5%90%8E%E6%9D%A5%E5%B0%B12027%E4%BA%86) — 1113.3万
-7. [2027KPL春季赛开战](https://www.douyin.com/search/2027KPL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%BC%80%E6%88%98) — 1062.3万
-8. [浓眉加盟勇士](https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB) — 1054.6万
-9. [展示我的跨年穿搭](https://www.douyin.com/search/%E5%B1%95%E7%A4%BA%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD) — 1054.6万
-10. [听永乐大钟108响迎新年](https://www.douyin.com/search/%E5%90%AC%E6%B0%B8%E4%B9%90%E5%A4%A7%E9%92%9F108%E5%93%8D%E8%BF%8E%E6%96%B0%E5%B9%B4) — 943.6万
+4. [2027全国两会召开时间](https://www.douyin.com/search/2027%E5%85%A8%E5%9B%BD%E4%B8%A4%E4%BC%9A%E5%8F%AC%E5%BC%80%E6%97%B6%E9%97%B4) — 1131.5万
+5. [再见2026你好2027](https://www.douyin.com/search/%E5%86%8D%E8%A7%812026%E4%BD%A0%E5%A5%BD2027) — 1129.8万
+6. [古巴驻华大使感谢中方支持](https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E6%84%9F%E8%B0%A2%E4%B8%AD%E6%96%B9%E6%94%AF%E6%8C%81) — 1120万
+7. [后来就2027了](https://www.douyin.com/search/%E5%90%8E%E6%9D%A5%E5%B0%B12027%E4%BA%86) — 1113.3万
+8. [节前消费市场热起来了](https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86) — 1107.1万
+9. [我的2026年终总结](https://www.douyin.com/search/%E6%88%91%E7%9A%842026%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93) — 1104.7万
+10. [2027KPL春季赛开战](https://www.douyin.com/search/2027KPL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%BC%80%E6%88%98) — 1062.3万
 
 ### 小红书
 
