@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2027-01-01 11:18**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2027-01-01 19:53**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -21,23 +21,23 @@
 4. [车厘子自由了但不好吃了](https://s.weibo.com/weibo?q=%23%E8%BD%A6%E5%8E%98%E5%AD%90%E8%87%AA%E7%94%B1%E4%BA%86%E4%BD%86%E4%B8%8D%E5%A5%BD%E5%90%83%E4%BA%86%23) — 92.5万
 5. [小米汽车2026年交付量](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A62026%E5%B9%B4%E4%BA%A4%E4%BB%98%E9%87%8F%23) — 83.7万
 6. [白小纯青稚抱着必出神图的决心](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E6%8A%B1%E7%9D%80%E5%BF%85%E5%87%BA%E7%A5%9E%E5%9B%BE%E7%9A%84%E5%86%B3%E5%BF%83%23) — 82.7万
-7. [阿信回应被质疑跨年舞台假唱](https://s.weibo.com/weibo?q=%23%E9%98%BF%E4%BF%A1%E5%9B%9E%E5%BA%94%E8%A2%AB%E8%B4%A8%E7%96%91%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E5%81%87%E5%94%B1%23) — 64.8万 · 新
-8. [BLG](https://s.weibo.com/weibo?q=BLG) — 64.4万
-9. [九江舰官宣舷号111](https://s.weibo.com/weibo?q=%23%E4%B9%9D%E6%B1%9F%E8%88%B0%E5%AE%98%E5%AE%A3%E8%88%B7%E5%8F%B7111%23) — 62.5万 · 新
-10. [中华儿女血脉相连](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%8D%8E%E5%84%BF%E5%A5%B3%E8%A1%80%E8%84%89%E7%9B%B8%E8%BF%9E%23) — 60.2万
+7. [Gucci母公司一年扔15.7万个包和鞋](https://s.weibo.com/weibo?q=%23Gucci%E6%AF%8D%E5%85%AC%E5%8F%B8%E4%B8%80%E5%B9%B4%E6%89%9415.7%E4%B8%87%E4%B8%AA%E5%8C%85%E5%92%8C%E9%9E%8B%23) — 70.9万 · 新
+8. [阿信回应被质疑跨年舞台假唱](https://s.weibo.com/weibo?q=%23%E9%98%BF%E4%BF%A1%E5%9B%9E%E5%BA%94%E8%A2%AB%E8%B4%A8%E7%96%91%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E5%81%87%E5%94%B1%23) — 64.8万 · 新
+9. [BLG](https://s.weibo.com/weibo?q=BLG) — 64.4万
+10. [九江舰官宣舷号111](https://s.weibo.com/weibo?q=%23%E4%B9%9D%E6%B1%9F%E8%88%B0%E5%AE%98%E5%AE%A3%E8%88%B7%E5%8F%B7111%23) — 62.5万 · 新
 
 ### 抖音
 
-1. [查收习近平主席的新年祝福](https://www.douyin.com/search/%E6%9F%A5%E6%94%B6%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F) — 1104.4万
-2. [2026硬核成绩单](https://www.douyin.com/search/2026%E7%A1%AC%E6%A0%B8%E6%88%90%E7%BB%A9%E5%8D%95) — 1089.2万
-3. [幸福需要大家一起创造和守护](https://www.douyin.com/search/%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4) — 1088万
-4. [2027年的第一条祝福](https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F) — 1076.1万
-5. [习近平：努力建设世界一流军队](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%EF%BC%9A%E5%8A%AA%E5%8A%9B%E5%BB%BA%E8%AE%BE%E4%B8%96%E7%95%8C%E4%B8%80%E6%B5%81%E5%86%9B%E9%98%9F) — 1057万
-6. [带着热爱和期许一起奔赴2027](https://www.douyin.com/search/%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027) — 1036万
-7. [长春大冬会火炬传递仪式](https://www.douyin.com/search/%E9%95%BF%E6%98%A5%E5%A4%A7%E5%86%AC%E4%BC%9A%E7%81%AB%E7%82%AC%E4%BC%A0%E9%80%92%E4%BB%AA%E5%BC%8F) — 1020.1万
-8. [2027年第一场升旗仪式](https://www.douyin.com/search/2027%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%9C%BA%E5%8D%87%E6%97%97%E4%BB%AA%E5%BC%8F) — 1017.6万
-9. [想看看你的跨年IP](https://www.douyin.com/search/%E6%83%B3%E7%9C%8B%E7%9C%8B%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4IP) — 1017.5万
-10. [好好生活的你就很了不起](https://www.douyin.com/search/%E5%A5%BD%E5%A5%BD%E7%94%9F%E6%B4%BB%E7%9A%84%E4%BD%A0%E5%B0%B1%E5%BE%88%E4%BA%86%E4%B8%8D%E8%B5%B7) — 951.6万
+1. [2026硬核成绩单](https://www.douyin.com/search/2026%E7%A1%AC%E6%A0%B8%E6%88%90%E7%BB%A9%E5%8D%95) — 1121.1万
+2. [军人家属证正式启用](https://www.douyin.com/search/%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8) — 1116.1万
+3. [辞旧迎新的最美画卷](https://www.douyin.com/search/%E8%BE%9E%E6%97%A7%E8%BF%8E%E6%96%B0%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7) — 1110万
+4. [羊年当然要做小羊美甲](https://www.douyin.com/search/%E7%BE%8A%E5%B9%B4%E5%BD%93%E7%84%B6%E8%A6%81%E5%81%9A%E5%B0%8F%E7%BE%8A%E7%BE%8E%E7%94%B2) — 1109.8万
+5. [查收习近平主席的新年祝福](https://www.douyin.com/search/%E6%9F%A5%E6%94%B6%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F) — 1104.4万
+6. [幸福需要大家一起创造和守护](https://www.douyin.com/search/%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4) — 1088万
+7. [2027年的第一条祝福](https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F) — 1076.1万
+8. [习近平：努力建设世界一流军队](https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%EF%BC%9A%E5%8A%AA%E5%8A%9B%E5%BB%BA%E8%AE%BE%E4%B8%96%E7%95%8C%E4%B8%80%E6%B5%81%E5%86%9B%E9%98%9F) — 1057万
+9. [写给你的新年信](https://www.douyin.com/search/%E5%86%99%E7%BB%99%E4%BD%A0%E7%9A%84%E6%96%B0%E5%B9%B4%E4%BF%A1) — 1043.7万
+10. [带着热爱和期许一起奔赴2027](https://www.douyin.com/search/%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027) — 1036万
 
 ### 小红书
 
