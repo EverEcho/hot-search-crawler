@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2027-01-02 04:33**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2027-01-02 09:43**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
-1. [3.5亿台iPhone或面临威胁](https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23) — 13万 · 热
-2. [皮卡晨50万年薪入职新景区](https://s.weibo.com/weibo?q=%23%E7%9A%AE%E5%8D%A1%E6%99%A850%E4%B8%87%E5%B9%B4%E8%96%AA%E5%85%A5%E8%81%8C%E6%96%B0%E6%99%AF%E5%8C%BA%23) — 6.2万
-3. [足迹2026](https://s.weibo.com/weibo?q=%23%E8%B6%B3%E8%BF%B92026%23) — 5.8万
-4. [贾玲隔两三天才回刘德华微信](https://s.weibo.com/weibo?q=%23%E8%B4%BE%E7%8E%B2%E9%9A%94%E4%B8%A4%E4%B8%89%E5%A4%A9%E6%89%8D%E5%9B%9E%E5%88%98%E5%BE%B7%E5%8D%8E%E5%BE%AE%E4%BF%A1%23) — 5.8万 · 热
-5. [睡觉并非越早越好](https://s.weibo.com/weibo?q=%23%E7%9D%A1%E8%A7%89%E5%B9%B6%E9%9D%9E%E8%B6%8A%E6%97%A9%E8%B6%8A%E5%A5%BD%23) — 5.8万
-6. [张一山方声明](https://s.weibo.com/weibo?q=%E5%BC%A0%E4%B8%80%E5%B1%B1%E6%96%B9%E5%A3%B0%E6%98%8E) — 5.8万
-7. [129万抗癌针纳入医保后患者自付10万](https://s.weibo.com/weibo?q=%23129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E6%82%A3%E8%80%85%E8%87%AA%E4%BB%9810%E4%B8%87%23) — 5.8万
-8. [复仇者联盟5泄露](https://s.weibo.com/weibo?q=%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E6%B3%84%E9%9C%B2) — 5.8万 · 电影
-9. [活明白的人开始松弛过年了](https://s.weibo.com/weibo?q=%E6%B4%BB%E6%98%8E%E7%99%BD%E7%9A%84%E4%BA%BA%E5%BC%80%E5%A7%8B%E6%9D%BE%E5%BC%9B%E8%BF%87%E5%B9%B4%E4%BA%86) — 5.8万
-10. [哈利波特剧版](https://s.weibo.com/weibo?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E5%89%A7%E7%89%88) — 5.8万 · 剧集
+1. [美国对伊朗发动大规模空袭](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD%23) — 195.3万 · 热
+2. [特朗普发表声明](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E8%A1%A8%E5%A3%B0%E6%98%8E%23) — 95.4万 · 新
+3. [足迹2026](https://s.weibo.com/weibo?q=%23%E8%B6%B3%E8%BF%B92026%23) — 74.9万
+4. [一夜之间伊朗发生了什么](https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%A4%9C%E4%B9%8B%E9%97%B4%E4%BC%8A%E6%9C%97%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%23) — 73.7万 · 新
+5. [美顺与长生 Lisa](https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F+Lisa) — 68.2万 · 新
+6. [贾玲 如果把我换成马丽呢](https://s.weibo.com/weibo?q=%E8%B4%BE%E7%8E%B2+%E5%A6%82%E6%9E%9C%E6%8A%8A%E6%88%91%E6%8D%A2%E6%88%90%E9%A9%AC%E4%B8%BD%E5%91%A2) — 39.2万 · 新
+7. [以色列试图刺杀伊朗最高领袖](https://s.weibo.com/weibo?q=%23%E4%BB%A5%E8%89%B2%E5%88%97%E8%AF%95%E5%9B%BE%E5%88%BA%E6%9D%80%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%23) — 37.3万 · 新
+8. [睡觉并非越早越好](https://s.weibo.com/weibo?q=%23%E7%9D%A1%E8%A7%89%E5%B9%B6%E9%9D%9E%E8%B6%8A%E6%97%A9%E8%B6%8A%E5%A5%BD%23) — 33.9万
+9. [导师称论文AI感太重取消预答辩](https://s.weibo.com/weibo?q=%E5%AF%BC%E5%B8%88%E7%A7%B0%E8%AE%BA%E6%96%87AI%E6%84%9F%E5%A4%AA%E9%87%8D%E5%8F%96%E6%B6%88%E9%A2%84%E7%AD%94%E8%BE%A9) — 33.7万
+10. [女子一眼通过模特图看出鞋子的问题](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E4%B8%80%E7%9C%BC%E9%80%9A%E8%BF%87%E6%A8%A1%E7%89%B9%E5%9B%BE%E7%9C%8B%E5%87%BA%E9%9E%8B%E5%AD%90%E7%9A%84%E9%97%AE%E9%A2%98%23) — 33.2万
 
 ### 抖音
 
-1. [军人家属证正式启用](https://www.douyin.com/search/%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8) — 1196.4万
-2. [2027向好吃的方向发展](https://www.douyin.com/search/2027%E5%90%91%E5%A5%BD%E5%90%83%E7%9A%84%E6%96%B9%E5%90%91%E5%8F%91%E5%B1%95) — 1146.8万
-3. [足迹2026](https://www.douyin.com/search/%E8%B6%B3%E8%BF%B92026) — 1125.4万
-4. [北京首钢95:78上海久事](https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A295:78%E4%B8%8A%E6%B5%B7%E4%B9%85%E4%BA%8B) — 1117万
-5. [2027年的第一条祝福](https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F) — 1060.4万
-6. [恭喜你刷到我2027第一条抖音](https://www.douyin.com/search/%E6%81%AD%E5%96%9C%E4%BD%A0%E5%88%B7%E5%88%B0%E6%88%912027%E7%AC%AC%E4%B8%80%E6%9D%A1%E6%8A%96%E9%9F%B3) — 1054.7万
-7. [有缘无份 这结局我认](https://www.douyin.com/search/%E6%9C%89%E7%BC%98%E6%97%A0%E4%BB%BD%20%E8%BF%99%E7%BB%93%E5%B1%80%E6%88%91%E8%AE%A4) — 941.5万
-8. [写给你的新年信](https://www.douyin.com/search/%E5%86%99%E7%BB%99%E4%BD%A0%E7%9A%84%E6%96%B0%E5%B9%B4%E4%BF%A1) — 938.6万
-9. [交换新年旅行愿望清单](https://www.douyin.com/search/%E4%BA%A4%E6%8D%A2%E6%96%B0%E5%B9%B4%E6%97%85%E8%A1%8C%E6%84%BF%E6%9C%9B%E6%B8%85%E5%8D%95) — 937.1万
-10. [地球村的不扫兴接力跨年](https://www.douyin.com/search/%E5%9C%B0%E7%90%83%E6%9D%91%E7%9A%84%E4%B8%8D%E6%89%AB%E5%85%B4%E6%8E%A5%E5%8A%9B%E8%B7%A8%E5%B9%B4) — 935.4万
+1. [军人家属证正式启用](https://www.douyin.com/search/%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8) — 1211.8万
+2. [交换新年旅行愿望清单](https://www.douyin.com/search/%E4%BA%A4%E6%8D%A2%E6%96%B0%E5%B9%B4%E6%97%85%E8%A1%8C%E6%84%BF%E6%9C%9B%E6%B8%85%E5%8D%95) — 1210.4万
+3. [足迹2026](https://www.douyin.com/search/%E8%B6%B3%E8%BF%B92026) — 1159.5万
+4. [2027向好吃的方向发展](https://www.douyin.com/search/2027%E5%90%91%E5%A5%BD%E5%90%83%E7%9A%84%E6%96%B9%E5%90%91%E5%8F%91%E5%B1%95) — 1146.8万
+5. [2027年的第一条祝福](https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F) — 1141.2万
+6. [北京首钢95:78上海久事](https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A295:78%E4%B8%8A%E6%B5%B7%E4%B9%85%E4%BA%8B) — 1117万
+7. [2027去迎接应该你的更好的明天](https://www.douyin.com/search/2027%E5%8E%BB%E8%BF%8E%E6%8E%A5%E5%BA%94%E8%AF%A5%E4%BD%A0%E7%9A%84%E6%9B%B4%E5%A5%BD%E7%9A%84%E6%98%8E%E5%A4%A9) — 1077.3万
+8. [恭喜你刷到我2027第一条抖音](https://www.douyin.com/search/%E6%81%AD%E5%96%9C%E4%BD%A0%E5%88%B7%E5%88%B0%E6%88%912027%E7%AC%AC%E4%B8%80%E6%9D%A1%E6%8A%96%E9%9F%B3) — 1054.7万
+9. [伊朗多地传出爆炸声](https://www.douyin.com/search/%E4%BC%8A%E6%9C%97%E5%A4%9A%E5%9C%B0%E4%BC%A0%E5%87%BA%E7%88%86%E7%82%B8%E5%A3%B0) — 1054.6万
+10. [有缘无份 这结局我认](https://www.douyin.com/search/%E6%9C%89%E7%BC%98%E6%97%A0%E4%BB%BD%20%E8%BF%99%E7%BB%93%E5%B1%80%E6%88%91%E8%AE%A4) — 941.5万
 
 ### 小红书
 
